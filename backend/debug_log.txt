@@ -1,0 +1,35 @@
+=== Account 106 (all matching) ===
+  106 - Accounts Receivable (Type: view) Tenant: 87d8d9fd
+  106 - Accounts Receivable (Type: view) Tenant: 2f546ea8
+  106 - Accounts Receivable (Type: view) Tenant: 0f7186cf
+  106001 - Trade Receivables (Type: receivable) Tenant: 87d8d9fd
+  106001 - Trade Receivables (Type: receivable) Tenant: 2f546ea8
+  106001 - Trade Receivables (Type: receivable) Tenant: 0f7186cf
+  106 - Accounts Receivable (Type: asset) Tenant: 93630a4c
+  106001 - Trade Receivable (Type: receivable) Tenant: 93630a4c
+  106 - Accounts Receivable (Type: view) Tenant: 2481cb02
+  106001 - Trade Receivables (Type: receivable) Tenant: 2481cb02
+
+=== Posted Lines for 106xxx accounts ===
+Found 17 lines
+  2025-12-23 | INV/2025/0001 | LEGACY-3959c92f | Type: out_invoice | D:100.00 C:0.00 | Acc: 106001
+  2025-12-23 | INV/2025/0009 | SO0059, PMT/2025/0001 | Type: out_invoice | D:500.00 C:0.00 | Acc: 106001
+  2025-12-23 | MISC/2025/0001 | Payment for Invoice 631f9064 | Type: entry | D:0.00 C:500.00 | Acc: 106001
+  2025-12-23 | MISC/2025/0006 | Simulation Payment | Type: entry | D:0.00 C:100.00 | Acc: 106001
+  2025-12-23 | MISC/2025/0002 | Payment for Invoice 796cc7ea | Type: entry | D:0.00 C:500.00 | Acc: 106001
+  2025-12-23 | MISC/2025/0007 | Integration Test Payment | Type: entry | D:0.00 C:500.00 | Acc: 106001
+  2025-12-23 | MISC/2025/0008 | Integration Test Payment | Type: entry | D:0.00 C:500.00 | Acc: 106001
+  2025-12-23 | MISC/2025/0009 | Integration Test Payment | Type: entry | D:0.00 C:500.00 | Acc: 106001
+  2025-12-23 | MISC/2025/0003 | Payment for Invoice db2da79a | Type: entry | D:0.00 C:500.00 | Acc: 106001
+  2025-12-23 | MISC/2025/0004 | Payment for Invoice 2c8ed715 | Type: entry | D:0.00 C:30.00 | Acc: 106001
+  2025-12-23 | MISC/2025/0005 | Payment for Invoice 6031bf3d | Type: entry | D:0.00 C:50.00 | Acc: 106001
+  2025-12-23 | MISC/2025/0006 | Payment for Invoice 626c9a59 | Type: entry | D:0.00 C:60.00 | Acc: 106001
+  2025-12-23 | MISC/2025/0007 | Payment for Invoice 6031bf3d | Type: entry | D:0.00 C:100.00 | Acc: 106001
+  2025-12-23 | MISC/2025/0005 | Simulation Payment | Type: entry | D:0.00 C:100.00 | Acc: 106001
+  2025-12-27 | MISC/2025/0002 | Payment for Invoice 3dd320d9 | Type: entry | D:0.00 C:2000.00 | Acc: 106001
+  2025-12-27 | MISC/2025/0003 | Payment for Invoice ce29281c | Type: entry | D:0.00 C:500.00 | Acc: 106001
+  2025-12-27 | MISC/2025/0001 | Payment for Invoice ec9e04f1 | Type: entry | D:0.00 C:2000.00 | Acc: 106001
+
+=== Tenant Analysis ===
+Tenants in account_move: ['2481cb02', '0f7186cf', '2f546ea8', '93630a4c']
+Tenants in account_account (106): ['2481cb02', '0f7186cf', '93630a4c', '2f546ea8', '87d8d9fd']

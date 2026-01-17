@@ -1,0 +1,271 @@
+﻿docker-compose : 
+Traceback (most recent 
+call last):
+At line:1 char:1
++ docker-compose exec 
+backend python 
+verify_avco.py 2>&1 | 
+Out-File -Fi ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~
+    + CategoryInfo        
+      : NotSpecified: (T  
+  raceback (most recent   
+  call last)::String)     
+[], RemoteException
+    + FullyQualifiedError 
+   Id : NativeCommandErr  
+  or
+ 
+  File "/usr/local/lib/pyt
+hon3.9/site-packages/sqlal
+chemy/orm/clsregistry.py",
+ line 516, in 
+_resolve_name
+    rval = d[token]
+  File "/usr/local/lib/pyt
+hon3.9/site-packages/sqlal
+chemy/util/_collections.py
+", line 345, in 
+__missing__
+    self[key] = val = 
+self.creator(key)
+  File "/usr/local/lib/pyt
+hon3.9/site-packages/sqlal
+chemy/orm/clsregistry.py",
+ line 484, in _access_cls
+    return 
+self.fallback[key]
+KeyError: 'CRMContact'
+
+The above exception was 
+the direct cause of the 
+following exception:
+
+Traceback (most recent 
+call last):
+  File 
+"/app/verify_avco.py", 
+line 21, in verify_avco
+    user = 
+db.query(User).first()
+  File "/usr/local/lib/pyt
+hon3.9/site-packages/sqlal
+chemy/orm/session.py", 
+line 2941, in query
+    return 
+self._query_cls(entities, 
+self, **kwargs)
+  File "/usr/local/lib/pyt
+hon3.9/site-packages/sqlal
+chemy/orm/query.py", line 
+276, in __init__
+    self._set_entities(ent
+ities)
+  File "/usr/local/lib/pyt
+hon3.9/site-packages/sqlal
+chemy/orm/query.py", line 
+288, in _set_entities
+    self._raw_columns = [
+  File "/usr/local/lib/pyt
+hon3.9/site-packages/sqlal
+chemy/orm/query.py", line 
+289, in <listcomp>
+    coercions.expect(
+  File "/usr/local/lib/pyt
+hon3.9/site-packages/sqlal
+chemy/sql/coercions.py", 
+line 389, in expect
+    insp._post_inspect
+  File "/usr/local/lib/pyt
+hon3.9/site-packages/sqlal
+chemy/util/langhelpers.py"
+, line 1338, in __get__
+    obj.__dict__[self.__na
+me__] = result = 
+self.fget(obj)
+  File "/usr/local/lib/pyt
+hon3.9/site-packages/sqlal
+chemy/orm/mapper.py", 
+line 2733, in 
+_post_inspect
+    
+self._check_configure()
+  File "/usr/local/lib/pyt
+hon3.9/site-packages/sqlal
+chemy/orm/mapper.py", 
+line 2410, in 
+_check_configure
+    _configure_registries(
+{self.registry}, 
+cascade=True)
+  File "/usr/local/lib/pyt
+hon3.9/site-packages/sqlal
+chemy/orm/mapper.py", 
+line 4227, in 
+_configure_registries
+    _do_configure_registri
+es(registries, cascade)
+  File "/usr/local/lib/pyt
+hon3.9/site-packages/sqlal
+chemy/orm/mapper.py", 
+line 4268, in 
+_do_configure_registries
+    mapper._post_configure
+_properties()
+  File "/usr/local/lib/pyt
+hon3.9/site-packages/sqlal
+chemy/orm/mapper.py", 
+line 2427, in 
+_post_configure_properties
+    prop.init()
+  File "/usr/local/lib/pyt
+hon3.9/site-packages/sqlal
+chemy/orm/interfaces.py", 
+line 595, in init
+    self.do_init()
+  File "/usr/local/lib/pyt
+hon3.9/site-packages/sqlal
+chemy/orm/relationships.py
+", line 1655, in do_init
+    self._setup_entity()
+  File "/usr/local/lib/pyt
+hon3.9/site-packages/sqlal
+chemy/orm/relationships.py
+", line 1865, in 
+_setup_entity
+    self._clsregistry_reso
+lve_name(argument)(),
+  File "/usr/local/lib/pyt
+hon3.9/site-packages/sqlal
+chemy/orm/clsregistry.py",
+ line 520, in 
+_resolve_name
+    self._raise_for_name(n
+ame, err)
+  File "/usr/local/lib/pyt
+hon3.9/site-packages/sqlal
+chemy/orm/clsregistry.py",
+ line 501, in 
+_raise_for_name
+    raise 
+exc.InvalidRequestError(
+sqlalchemy.exc.InvalidRequ
+estError: When 
+initializing mapper Mapper
+[PurchaseOrder(purchase_or
+ders)], expression 
+'CRMContact' failed to 
+locate a name 
+('CRMContact'). If this 
+is a class name, consider 
+adding this 
+relationship() to the 
+<class 'modules.purchase.m
+odels.PurchaseOrder'> 
+class after both 
+dependent classes have 
+been defined.
+Traceback (most recent 
+call last):
+  File 
+"/app/verify_avco.py", 
+line 21, in verify_avco
+    user = 
+db.query(User).first()
+  File "/usr/local/lib/pyt
+hon3.9/site-packages/sqlal
+chemy/orm/session.py", 
+line 2941, in query
+    return 
+self._query_cls(entities, 
+self, **kwargs)
+  File "/usr/local/lib/pyt
+hon3.9/site-packages/sqlal
+chemy/orm/query.py", line 
+276, in __init__
+    self._set_entities(ent
+ities)
+  File "/usr/local/lib/pyt
+hon3.9/site-packages/sqlal
+chemy/orm/query.py", line 
+288, in _set_entities
+    self._raw_columns = [
+  File "/usr/local/lib/pyt
+hon3.9/site-packages/sqlal
+chemy/orm/query.py", line 
+289, in <listcomp>
+    coercions.expect(
+  File "/usr/local/lib/pyt
+hon3.9/site-packages/sqlal
+chemy/sql/coercions.py", 
+line 389, in expect
+    insp._post_inspect
+  File "/usr/local/lib/pyt
+hon3.9/site-packages/sqlal
+chemy/util/langhelpers.py"
+, line 1338, in __get__
+    obj.__dict__[self.__na
+me__] = result = 
+self.fget(obj)
+  File "/usr/local/lib/pyt
+hon3.9/site-packages/sqlal
+chemy/orm/mapper.py", 
+line 2733, in 
+_post_inspect
+    
+self._check_configure()
+  File "/usr/local/lib/pyt
+hon3.9/site-packages/sqlal
+chemy/orm/mapper.py", 
+line 2410, in 
+_check_configure
+    _configure_registries(
+{self.registry}, 
+cascade=True)
+  File "/usr/local/lib/pyt
+hon3.9/site-packages/sqlal
+chemy/orm/mapper.py", 
+line 4227, in 
+_configure_registries
+    _do_configure_registri
+es(registries, cascade)
+  File "/usr/local/lib/pyt
+hon3.9/site-packages/sqlal
+chemy/orm/mapper.py", 
+line 4264, in 
+_do_configure_registries
+    raise e
+sqlalchemy.exc.InvalidRequ
+estError: One or more 
+mappers failed to 
+initialize - can't 
+proceed with 
+initialization of other 
+mappers. Triggering 
+mapper: 'Mapper[PurchaseOr
+der(purchase_orders)]'. 
+Original exception was: 
+When initializing mapper M
+apper[PurchaseOrder(purcha
+se_orders)], expression 
+'CRMContact' failed to 
+locate a name 
+('CRMContact'). If this 
+is a class name, consider 
+adding this 
+relationship() to the 
+<class 'modules.purchase.m
+odels.PurchaseOrder'> 
+class after both 
+dependent classes have 
+been defined.
+
+--- AVCO Verification Started ---
+
+!!! Error: When initializing mapper Mapper[PurchaseOrder(purchase_orders)], expression 'CRMContact' failed to locate a name ('CRMContact'). If this is a class name, consider adding this relationship() to the <class 'modules.purchase.models.PurchaseOrder'> class after both dependent classes have been defined.
+
+--- AVCO Verification Started ---
+
+!!! Error: One or more mappers failed to initialize - can't proceed with initialization of other mappers. Triggering mapper: 'Mapper[PurchaseOrder(purchase_orders)]'. Original exception was: When initializing mapper Mapper[PurchaseOrder(purchase_orders)], expression 'CRMContact' failed to locate a name ('CRMContact'). If this is a class name, consider adding this relationship() to the <class 'modules.purchase.models.PurchaseOrder'> class after both dependent classes have been defined.

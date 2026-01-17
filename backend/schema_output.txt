@@ -1,0 +1,24 @@
+erp_transactions columns:
+  id: uuid
+  tenant_id: uuid
+  amount: numeric
+  date: timestamp without time zone
+  type: character varying
+  description: text
+
+--- Checking invoice schema ---
+invoices columns:
+  created_at: timestamp without time zone
+  tenant_id: uuid
+  contact_id: uuid
+  due_date: timestamp without time zone
+  id: uuid
+  total_amount: numeric
+  subtotal: numeric
+  tax_amount: numeric
+  apply_tax: boolean
+  tax_rate: numeric
+  apply_discount_notice: boolean
+  discount_notice_rate: numeric
+  status: character varying
+  notes: text

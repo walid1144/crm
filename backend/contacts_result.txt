@@ -1,0 +1,8 @@
+Searching for x3 vendor contacts...
+Found 1 contacts.
+--------------------
+ID: b88bf054-86de-43d4-90f5-e61f5b953ce4
+Name: x3 vendor
+Tenant: 2481cb02-57c2-4380-8f64-482e8bb648a5
+Lines: 0
+--------------------

@@ -1,0 +1,6 @@
+/app/debug_products.py:47: PydanticDeprecatedSince20: The `from_orm` method is deprecated; set `model_config['from_attributes']=True` and use `model_validate` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  ProductResponse.from_orm(p)
+--- START DEBUG ---
+Tenant ID: 93630a4c-4621-45a8-9fb6-4559ea8dcd08
+Found 24 products in DB
+--- SUCCESS: All products serialized ---

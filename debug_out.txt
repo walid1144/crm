@@ -1,0 +1,19 @@
+/usr/local/lib/python3.9/site-packages/pydantic/_internal/_config.py:383: UserWarning: Valid config keys have changed in V2:
+* 'orm_mode' has been renamed to 'from_attributes'
+  warnings.warn(message, UserWarning)
+/app/debug_products.py:47: PydanticDeprecatedSince20: The `from_orm` method is deprecated; set `model_config['from_attributes']=True` and use `model_validate` instead. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+  ProductResponse.from_orm(p)
+Traceback (most recent call last):
+  File "/app/debug_products.py", line 51, in <module>
+    raise e
+  File "/app/debug_products.py", line 47, in <module>
+    ProductResponse.from_orm(p)
+  File "/usr/local/lib/python3.9/site-packages/pydantic/main.py", line 1472, in from_orm
+    raise PydanticUserError(
+pydantic.errors.PydanticUserError: You must set the config attribute `from_attributes=True` to use from_orm
+--- START DEBUG ---
+Tenant ID: 93630a4c-4621-45a8-9fb6-4559ea8dcd08
+Found 24 products in DB
+!!! Serialization Error for product i phone 15 (ID: 78278bea-0b77-438e-8b7a-961f236d241a): You must set the config attribute `from_attributes=True` to use from_orm
+Data: SalesPrice=1000.00 (<class 'decimal.Decimal'>), CostPrice=800.00 (<class 'decimal.Decimal'>), Qty=20.00 (<class 'decimal.Decimal'>)
+--- FAILURE: You must set the config attribute `from_attributes=True` to use from_orm ---

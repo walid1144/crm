@@ -1,0 +1,19 @@
+Connecting to database...
+Fetching All Tenants...
+
+--- Seeding for Tenant: OmniBusiness HQ (93630a4c-4621-45a8-9fb6-4559ea8dcd08) ---
+Seeding Leave Types...
+  + Created: Paid Time Off
+  + Created: Sick Leave
+  + Created: Unpaid Leave
+Seeding Salary Rules...
+  + Created Rule: Basic Salary
+  + Created Rule: Housing Allowance
+  + Created Rule: Transport Allowance
+  + Created Rule: Gross Salary
+  + Created Rule: Social Security
+  + Created Rule: Net Salary
+Seeding Salary Structure...
+  + Created Structure: Standard Software Engineer
+  + Linked rules
+✅ Seeding Complete!

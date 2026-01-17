@@ -1,0 +1,4 @@
+Contact: x3 vendor (b88bf054-86de-43d4-90f5-e61f5b953ce4) <class 'uuid.UUID'>
+Checking lines in DB...
+Found 70 total lines with partner_id.
+Total Matches: 0

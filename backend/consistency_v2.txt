@@ -1,0 +1,9 @@
+Active Contact: x3 vendor | ID: b88bf054-86de-43d4-90f5-e61f5b953ce4
+
+--- Purchase Orders ---
+Error: (psycopg2.errors.UndefinedColumn) column "partner_id" does not exist
+LINE 1: SELECT id, name, partner_id FROM purchase_orders
+                         ^
+
+[SQL: SELECT id, name, partner_id FROM purchase_orders]
+(Background on this error at: https://sqlalche.me/e/20/f405)

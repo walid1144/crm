@@ -1,0 +1,36 @@
+User: admin@omnibusiness.com
+Tenant ID: 93630a4c-4621-45a8-9fb6-4559ea8dcd08
+
+=== Testing get_finance_summary ===
+ERROR: AttributeError: 'APIRouter' object has no attribute 'get_finance_summary'
+Traceback (most recent call last):
+  File "/app/diagnose.py", line 21, in <module>
+    result = reports_router.get_finance_summary(
+AttributeError: 'APIRouter' object has no attribute 'get_finance_summary'
+
+
+=== Testing get_profit_loss ===
+ERROR: AttributeError: 'APIRouter' object has no attribute 'get_profit_loss'
+Traceback (most recent call last):
+  File "/app/diagnose.py", line 34, in <module>
+    result = reports_router.get_profit_loss(
+AttributeError: 'APIRouter' object has no attribute 'get_profit_loss'
+
+
+=== Testing get_cash_flow ===
+ERROR: AttributeError: 'APIRouter' object has no attribute 'get_cash_flow'
+Traceback (most recent call last):
+  File "/app/diagnose.py", line 47, in <module>
+    result = reports_router.get_cash_flow(
+AttributeError: 'APIRouter' object has no attribute 'get_cash_flow'
+
+
+=== Testing get_accounts_receivable ===
+ERROR: AttributeError: 'APIRouter' object has no attribute 'get_accounts_receivable'
+Traceback (most recent call last):
+  File "/app/diagnose.py", line 58, in <module>
+    result = reports_router.get_accounts_receivable(
+AttributeError: 'APIRouter' object has no attribute 'get_accounts_receivable'
+
+
+Done!

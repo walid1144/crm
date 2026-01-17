@@ -1,0 +1,22 @@
+106002 | ehab | DB:3000.00 | CR:2500.00
+105003 | Inventory - w1 | DB:22800.00 | CR:0.00
+401999 | Debug Revenue | DB:0.00 | CR:2100.00
+201999 | Debug Liability | DB:0.00 | CR:2000.00
+108002 | Bank - EGP | DB:1240.00 | CR:1000.00
+101999 | Debug Asset | DB:2000.00 | CR:0.00
+301999 | Debug Expense | DB:800.00 | CR:0.00
+101001 | Machinery & Equipment | DB:4000.00 | CR:0.00
+201002 | x3 vendor | DB:0.00 | CR:4000.00
+106003 | hassan | DB:3000.00 | CR:2000.00
+401001 | Product Sales | DB:0.00 | CR:12100.00
+302002 | Utilities | DB:1000.00 | CR:0.00
+108999 | Debug Bank | DB:1200.00 | CR:0.00
+302003 | test | DB:500.00 | CR:0.00
+105001 | Inventory - Raw Materials | DB:1000.00 | CR:0.00
+106001 | Trade Receivables | DB:6100.00 | CR:1740.00
+108001 | Cash on Hand | DB:5000.00 | CR:23300.00
+108002 | Bank | DB:1700.00 | CR:0.00
+105001 | Inventory (Old/Raw Materials) | DB:22800.00 | CR:22800.00
+106001 | Trade Receivable | DB:100.00 | CR:1700.00
+205001 | Trade Payables | DB:22800.00 | CR:22800.00
+205001 | Trade Payable | DB:0.00 | CR:1000.00

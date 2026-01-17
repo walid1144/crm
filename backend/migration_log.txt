@@ -1,0 +1,197 @@
+Found 2 legacy invoices
+
+Invoice ID: dcf68ef4-9aad-4e03-bc07-9e937d48a722
+  Total: 7000.00
+  Contact: 217dd053-1f7a-41d7-a7d4-23bda34cd3e6
+  Tenant: 4650dc66-6c8d-4cc9-af10-809f6da948d6
+  Receivable acc: None
+  Revenue acc: None
+  ERROR: Foreign key associated with column 'account_account.tenant_id' could not find table 'tenants' with which to generate a foreign key to target column 'id'
+Traceback (most recent call last):
+  File "C:\Users\Elsayed3d\Desktop\crm\backend\migrate_invoices_to_ledger.py", line 49, in run
+    rec = acc_crud.ensure_default_account(db, tenant_id, "106001", "Trade Receivables", "receivable")
+  File "C:\Users\Elsayed3d\Desktop\crm\backend\modules\finance\accounting_crud.py", line 303, in ensure_default_account
+    db.commit()
+    ~~~~~~~~~^^
+  File "C:\Users\Elsayed3d\AppData\Roaming\Python\Python313\site-packages\sqlalchemy\orm\session.py", line 2030, in commit
+    trans.commit(_to_root=True)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "<string>", line 2, in commit
+  File "C:\Users\Elsayed3d\AppData\Roaming\Python\Python313\site-packages\sqlalchemy\orm\state_changes.py", line 137, in _go
+    ret_value = fn(self, *arg, **kw)
+  File "C:\Users\Elsayed3d\AppData\Roaming\Python\Python313\site-packages\sqlalchemy\orm\session.py", line 1311, in commit
+    self._prepare_impl()
+    ~~~~~~~~~~~~~~~~~~^^
+  File "<string>", line 2, in _prepare_impl
+  File "C:\Users\Elsayed3d\AppData\Roaming\Python\Python313\site-packages\sqlalchemy\orm\state_changes.py", line 137, in _go
+    ret_value = fn(self, *arg, **kw)
+  File "C:\Users\Elsayed3d\AppData\Roaming\Python\Python313\site-packages\sqlalchemy\orm\session.py", line 1286, in _prepare_impl
+    self.session.flush()
+    ~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\Elsayed3d\AppData\Roaming\Python\Python313\site-packages\sqlalchemy\orm\session.py", line 4331, in flush
+    self._flush(objects)
+    ~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\Elsayed3d\AppData\Roaming\Python\Python313\site-packages\sqlalchemy\orm\session.py", line 4466, in _flush
+    with util.safe_reraise():
+         ~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\Elsayed3d\AppData\Roaming\Python\Python313\site-packages\sqlalchemy\util\langhelpers.py", line 224, in __exit__
+    raise exc_value.with_traceback(exc_tb)
+  File "C:\Users\Elsayed3d\AppData\Roaming\Python\Python313\site-packages\sqlalchemy\orm\session.py", line 4427, in _flush
+    flush_context.execute()
+    ~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\Elsayed3d\AppData\Roaming\Python\Python313\site-packages\sqlalchemy\orm\unitofwork.py", line 466, in execute
+    rec.execute(self)
+    ~~~~~~~~~~~^^^^^^
+  File "C:\Users\Elsayed3d\AppData\Roaming\Python\Python313\site-packages\sqlalchemy\orm\unitofwork.py", line 642, in execute
+    util.preloaded.orm_persistence.save_obj(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        self.mapper,
+        ^^^^^^^^^^^^
+        uow.states_for_mapper_hierarchy(self.mapper, False, False),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        uow,
+        ^^^^
+    )
+    ^
+  File "C:\Users\Elsayed3d\AppData\Roaming\Python\Python313\site-packages\sqlalchemy\orm\persistence.py", line 76, in save_obj
+    for table, mapper in base_mapper._sorted_tables.items():
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Elsayed3d\AppData\Roaming\Python\Python313\site-packages\sqlalchemy\util\langhelpers.py", line 1338, in __get__
+    obj.__dict__[self.__name__] = result = self.fget(obj)
+                                           ~~~~~~~~~^^^^^
+  File "C:\Users\Elsayed3d\AppData\Roaming\Python\Python313\site-packages\sqlalchemy\orm\mapper.py", line 4073, in _sorted_tables
+    sorted_ = sql_util.sort_tables(
+        table_to_mapper,
+        skip_fn=skip,
+        extra_dependencies=extra_dependencies,
+    )
+  File "C:\Users\Elsayed3d\AppData\Roaming\Python\Python313\site-packages\sqlalchemy\sql\ddl.py", line 1318, in sort_tables
+    for (t, fkcs) in sort_tables_and_constraints(
+                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        tables,
+        ^^^^^^^
+    ...<2 lines>...
+        _warn_for_cycles=True,
+        ^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\Elsayed3d\AppData\Roaming\Python\Python313\site-packages\sqlalchemy\sql\ddl.py", line 1388, in sort_tables_and_constraints
+    filtered = filter_fn(fkc)
+  File "C:\Users\Elsayed3d\AppData\Roaming\Python\Python313\site-packages\sqlalchemy\sql\ddl.py", line 1308, in _skip_fn
+    if fixed_skip_fn(fk):
+       ~~~~~~~~~~~~~^^^^
+  File "C:\Users\Elsayed3d\AppData\Roaming\Python\Python313\site-packages\sqlalchemy\orm\mapper.py", line 4056, in skip
+    dep = table_to_mapper.get(fk.column.table)
+                              ^^^^^^^^^
+  File "C:\Users\Elsayed3d\AppData\Roaming\Python\Python313\site-packages\sqlalchemy\util\langhelpers.py", line 1226, in __get__
+    obj.__dict__[self.__name__] = result = self.fget(obj)
+                                           ~~~~~~~~~^^^^^
+  File "C:\Users\Elsayed3d\AppData\Roaming\Python\Python313\site-packages\sqlalchemy\sql\schema.py", line 3199, in column
+    return self._resolve_column()
+           ~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\Elsayed3d\AppData\Roaming\Python\Python313\site-packages\sqlalchemy\sql\schema.py", line 3222, in _resolve_column
+    raise exc.NoReferencedTableError(
+    ...<5 lines>...
+    )
+sqlalchemy.exc.NoReferencedTableError: Foreign key associated with column 'account_account.tenant_id' could not find table 'tenants' with which to generate a foreign key to target column 'id'
+
+
+Invoice ID: 3959c92f-55b4-4f7e-8b78-09ea4fbb1d73
+  Total: 100.00
+  Contact: 835e8c67-d155-435b-96cc-dda65b5ff9d4
+  Tenant: 93630a4c-4621-45a8-9fb6-4559ea8dcd08
+  Receivable acc: 876edfc9-4bd4-4253-91a3-bbd1adbb2a34
+  Revenue acc: None
+  ERROR: Foreign key associated with column 'account_account.tenant_id' could not find table 'tenants' with which to generate a foreign key to target column 'id'
+Traceback (most recent call last):
+  File "C:\Users\Elsayed3d\Desktop\crm\backend\migrate_invoices_to_ledger.py", line 53, in run
+    rev = acc_crud.ensure_default_account(db, tenant_id, "401001", "Sales Revenue", "income")
+  File "C:\Users\Elsayed3d\Desktop\crm\backend\modules\finance\accounting_crud.py", line 303, in ensure_default_account
+    db.commit()
+    ~~~~~~~~~^^
+  File "C:\Users\Elsayed3d\AppData\Roaming\Python\Python313\site-packages\sqlalchemy\orm\session.py", line 2030, in commit
+    trans.commit(_to_root=True)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "<string>", line 2, in commit
+  File "C:\Users\Elsayed3d\AppData\Roaming\Python\Python313\site-packages\sqlalchemy\orm\state_changes.py", line 137, in _go
+    ret_value = fn(self, *arg, **kw)
+  File "C:\Users\Elsayed3d\AppData\Roaming\Python\Python313\site-packages\sqlalchemy\orm\session.py", line 1311, in commit
+    self._prepare_impl()
+    ~~~~~~~~~~~~~~~~~~^^
+  File "<string>", line 2, in _prepare_impl
+  File "C:\Users\Elsayed3d\AppData\Roaming\Python\Python313\site-packages\sqlalchemy\orm\state_changes.py", line 137, in _go
+    ret_value = fn(self, *arg, **kw)
+  File "C:\Users\Elsayed3d\AppData\Roaming\Python\Python313\site-packages\sqlalchemy\orm\session.py", line 1286, in _prepare_impl
+    self.session.flush()
+    ~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\Elsayed3d\AppData\Roaming\Python\Python313\site-packages\sqlalchemy\orm\session.py", line 4331, in flush
+    self._flush(objects)
+    ~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\Elsayed3d\AppData\Roaming\Python\Python313\site-packages\sqlalchemy\orm\session.py", line 4466, in _flush
+    with util.safe_reraise():
+         ~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\Elsayed3d\AppData\Roaming\Python\Python313\site-packages\sqlalchemy\util\langhelpers.py", line 224, in __exit__
+    raise exc_value.with_traceback(exc_tb)
+  File "C:\Users\Elsayed3d\AppData\Roaming\Python\Python313\site-packages\sqlalchemy\orm\session.py", line 4427, in _flush
+    flush_context.execute()
+    ~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\Elsayed3d\AppData\Roaming\Python\Python313\site-packages\sqlalchemy\orm\unitofwork.py", line 466, in execute
+    rec.execute(self)
+    ~~~~~~~~~~~^^^^^^
+  File "C:\Users\Elsayed3d\AppData\Roaming\Python\Python313\site-packages\sqlalchemy\orm\unitofwork.py", line 642, in execute
+    util.preloaded.orm_persistence.save_obj(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        self.mapper,
+        ^^^^^^^^^^^^
+        uow.states_for_mapper_hierarchy(self.mapper, False, False),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        uow,
+        ^^^^
+    )
+    ^
+  File "C:\Users\Elsayed3d\AppData\Roaming\Python\Python313\site-packages\sqlalchemy\orm\persistence.py", line 76, in save_obj
+    for table, mapper in base_mapper._sorted_tables.items():
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Elsayed3d\AppData\Roaming\Python\Python313\site-packages\sqlalchemy\util\langhelpers.py", line 1338, in __get__
+    obj.__dict__[self.__name__] = result = self.fget(obj)
+                                           ~~~~~~~~~^^^^^
+  File "C:\Users\Elsayed3d\AppData\Roaming\Python\Python313\site-packages\sqlalchemy\orm\mapper.py", line 4073, in _sorted_tables
+    sorted_ = sql_util.sort_tables(
+        table_to_mapper,
+        skip_fn=skip,
+        extra_dependencies=extra_dependencies,
+    )
+  File "C:\Users\Elsayed3d\AppData\Roaming\Python\Python313\site-packages\sqlalchemy\sql\ddl.py", line 1318, in sort_tables
+    for (t, fkcs) in sort_tables_and_constraints(
+                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        tables,
+        ^^^^^^^
+    ...<2 lines>...
+        _warn_for_cycles=True,
+        ^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\Elsayed3d\AppData\Roaming\Python\Python313\site-packages\sqlalchemy\sql\ddl.py", line 1388, in sort_tables_and_constraints
+    filtered = filter_fn(fkc)
+  File "C:\Users\Elsayed3d\AppData\Roaming\Python\Python313\site-packages\sqlalchemy\sql\ddl.py", line 1308, in _skip_fn
+    if fixed_skip_fn(fk):
+       ~~~~~~~~~~~~~^^^^
+  File "C:\Users\Elsayed3d\AppData\Roaming\Python\Python313\site-packages\sqlalchemy\orm\mapper.py", line 4056, in skip
+    dep = table_to_mapper.get(fk.column.table)
+                              ^^^^^^^^^
+  File "C:\Users\Elsayed3d\AppData\Roaming\Python\Python313\site-packages\sqlalchemy\util\langhelpers.py", line 1226, in __get__
+    obj.__dict__[self.__name__] = result = self.fget(obj)
+                                           ~~~~~~~~~^^^^^
+  File "C:\Users\Elsayed3d\AppData\Roaming\Python\Python313\site-packages\sqlalchemy\sql\schema.py", line 3199, in column
+    return self._resolve_column()
+           ~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\Elsayed3d\AppData\Roaming\Python\Python313\site-packages\sqlalchemy\sql\schema.py", line 3222, in _resolve_column
+    raise exc.NoReferencedTableError(
+    ...<5 lines>...
+    )
+sqlalchemy.exc.NoReferencedTableError: Foreign key associated with column 'account_account.tenant_id' could not find table 'tenants' with which to generate a foreign key to target column 'id'
+
+
+==================================================
+Done! Migrated 0 of 2 invoices
+==================================================

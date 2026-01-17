@@ -1,0 +1,6 @@
+Dump Time: Sat Dec 27 17:44:27 2025
+Transactions for watch vendor (7b204b1d-9d33-4a56-82d2-2e36e3d4b17a):
+2025-12-27 | BILL-adf4b030-a368-4ef4-81dd-a848f25b2b42 | Acc: 105001 | D: 22800.00 | C: 0.00 | ID: 4cb89c15-f29c-4002-af22-2098817a59e2
+2025-12-27 | BILL-adf4b030-a368-4ef4-81dd-a848f25b2b42 | Acc: 205001 | D: 0.00 | C: 22800.00 | ID: 4cb89c15-f29c-4002-af22-2098817a59e2
+2025-12-27 | Payment for Bill 4cb89c15 | Acc: 205001 | D: 22800.00 | C: 0.00 | ID: 0c5a8e92-5e74-4e86-9fd4-afe3e9a20504
+2025-12-27 | Payment for Bill 4cb89c15 | Acc: 108001 | D: 0.00 | C: 22800.00 | ID: 0c5a8e92-5e74-4e86-9fd4-afe3e9a20504

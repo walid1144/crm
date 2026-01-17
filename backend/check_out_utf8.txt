@@ -1,0 +1,236 @@
+﻿Total accounts found: 233
+ID: 252d9050-d5cc-4f0b-8f2a-b477481b8bcf | Code: 1 | Name: Assets | Type: view | Tenant: 5c0e354c-c157-427f-a8fc-bcb0b8ec3157
+ID: 163993c8-bf40-492b-8344-1edfcd8acd7b | Code: 1 | Name: Assets | Type: view | Tenant: 0f7186cf-d40c-4569-b1f3-88fd935821a8
+ID: 355a5bcb-950b-4b2f-8258-e6450a591694 | Code: 1 | Name: Assets | Type: view | Tenant: 87d8d9fd-9bfc-456f-8018-8d28fadadf28
+ID: 01381d34-9e29-4779-8bce-54be876a0a47 | Code: 1 | Name: Assets | Type: view | Tenant: 2481cb02-57c2-4380-8f64-482e8bb648a5
+ID: d309d339-5bfd-495f-807a-59dee2d9cdfe | Code: 1 | Name: Assets | Type: view | Tenant: 2f546ea8-b12f-4d15-bbdb-9650412fa361
+ID: 94939a7c-d335-471a-b915-4becb40da4e2 | Code: 101 | Name: Fixed Assets | Type: view | Tenant: 2f546ea8-b12f-4d15-bbdb-9650412fa361
+ID: 835fc8cf-ad6a-4fdd-8ca5-3e31062ec034 | Code: 101 | Name: Fixed Assets | Type: view | Tenant: 0f7186cf-d40c-4569-b1f3-88fd935821a8
+ID: 2ddea533-cfdb-4b70-ba62-9fee15d89fb6 | Code: 101 | Name: Fixed Assets | Type: view | Tenant: 87d8d9fd-9bfc-456f-8018-8d28fadadf28
+ID: efc362c4-808b-4c75-876a-5036e84f8cdb | Code: 101 | Name: Fixed Assets | Type: view | Tenant: 2481cb02-57c2-4380-8f64-482e8bb648a5
+ID: b8774c07-4e66-4afa-847d-d35af06d72ec | Code: 101 | Name: Fixed Assets | Type: view | Tenant: 5c0e354c-c157-427f-a8fc-bcb0b8ec3157
+ID: b9195445-f849-4f79-a566-70ac3bad2ae0 | Code: 101001 | Name: Machinery & Equipment | Type: regular | Tenant: 5c0e354c-c157-427f-a8fc-bcb0b8ec3157
+ID: 53221ec6-eacc-431e-abea-12613d4a59ad | Code: 101001 | Name: Machinery & Equipment | Type: regular | Tenant: 2f546ea8-b12f-4d15-bbdb-9650412fa361
+ID: e6f9babc-0116-4def-82e0-5788a7b2036f | Code: 101001 | Name: Machinery & Equipment | Type: regular | Tenant: 87d8d9fd-9bfc-456f-8018-8d28fadadf28
+ID: 72cdaf4d-6d16-4310-af23-aa19df220487 | Code: 101001 | Name: Machinery & Equipment | Type: regular | Tenant: 0f7186cf-d40c-4569-b1f3-88fd935821a8
+ID: f07e1288-a58b-49d6-bb11-cbaa32af704b | Code: 101001 | Name: Machinery & Equipment | Type: regular | Tenant: 2481cb02-57c2-4380-8f64-482e8bb648a5
+ID: 183edda4-02aa-403a-8b25-6ff676b3d2ad | Code: 101002 | Name: Vehicles | Type: regular | Tenant: 5c0e354c-c157-427f-a8fc-bcb0b8ec3157
+ID: f84b4417-7f72-4dab-bf29-b18a3494a7e0 | Code: 101002 | Name: Vehicles | Type: regular | Tenant: 87d8d9fd-9bfc-456f-8018-8d28fadadf28
+ID: 23d0666c-e41b-4610-84ab-e420d12a3f12 | Code: 101002 | Name: Vehicles | Type: regular | Tenant: 2f546ea8-b12f-4d15-bbdb-9650412fa361
+ID: 47aef90b-9212-4782-a0e9-37376ebee379 | Code: 101002 | Name: Vehicles | Type: regular | Tenant: 2481cb02-57c2-4380-8f64-482e8bb648a5
+ID: 12579bb6-e38e-4290-8649-97a1bea4499f | Code: 101002 | Name: Vehicles | Type: regular | Tenant: 0f7186cf-d40c-4569-b1f3-88fd935821a8
+ID: e75c50bd-dc30-4aa2-b902-12c4e7f0ed6b | Code: 101003 | Name: Furniture & Fixtures | Type: regular | Tenant: 0f7186cf-d40c-4569-b1f3-88fd935821a8
+ID: 84649ecd-6e3a-4e8b-8be7-5f2ec55802ab | Code: 101003 | Name: Furniture & Fixtures | Type: regular | Tenant: 87d8d9fd-9bfc-456f-8018-8d28fadadf28
+ID: cd047b42-29b0-4f03-9282-e333ad6ac340 | Code: 101003 | Name: Furniture & Fixtures | Type: regular | Tenant: 2481cb02-57c2-4380-8f64-482e8bb648a5
+ID: 10f3acdb-feff-40ec-9825-9f3976bdf930 | Code: 101003 | Name: Furniture & Fixtures | Type: regular | Tenant: 5c0e354c-c157-427f-a8fc-bcb0b8ec3157
+ID: e0b825d3-88ef-41c9-85ba-cb9994395a00 | Code: 101003 | Name: Furniture & Fixtures | Type: regular | Tenant: 2f546ea8-b12f-4d15-bbdb-9650412fa361
+ID: 8afd01e2-aa45-493f-b35b-90740c4fc5d3 | Code: 101999 | Name: Debug Asset | Type: regular | Tenant: 93630a4c-4621-45a8-9fb6-4559ea8dcd08
+ID: 6c419fd2-f4be-4e06-ab66-9f7f9addc5b2 | Code: 102 | Name: Projects in Progress | Type: view | Tenant: 5c0e354c-c157-427f-a8fc-bcb0b8ec3157
+ID: 3b5b204e-a966-4442-81f1-0ed1e75755c5 | Code: 102 | Name: Projects in Progress | Type: view | Tenant: 87d8d9fd-9bfc-456f-8018-8d28fadadf28
+ID: 2d4132be-da6b-4737-9ca3-ea22ef6b1fd5 | Code: 102 | Name: Projects in Progress | Type: view | Tenant: 0f7186cf-d40c-4569-b1f3-88fd935821a8
+ID: 7f56c665-9198-464c-b101-8a9b935861fc | Code: 102 | Name: Projects in Progress | Type: view | Tenant: 2481cb02-57c2-4380-8f64-482e8bb648a5
+ID: f86cfc8b-fce5-4cfd-a5f3-781340294fbd | Code: 102 | Name: Projects in Progress | Type: view | Tenant: 2f546ea8-b12f-4d15-bbdb-9650412fa361
+ID: 619d19f2-ec34-4a21-9d00-b6ce6dbbd074 | Code: 105 | Name: Inventory | Type: view | Tenant: 2481cb02-57c2-4380-8f64-482e8bb648a5
+ID: b669159e-bcf6-4740-9c56-5987a08fad9e | Code: 105 | Name: Inventory | Type: view | Tenant: 5c0e354c-c157-427f-a8fc-bcb0b8ec3157
+ID: e962ae55-2045-4f6d-80a9-496b37b0a775 | Code: 105 | Name: Inventory | Type: view | Tenant: 2f546ea8-b12f-4d15-bbdb-9650412fa361
+ID: 359e16e2-3a6c-4b05-a55e-b51f7af30a06 | Code: 105 | Name: Inventory | Type: view | Tenant: 0f7186cf-d40c-4569-b1f3-88fd935821a8
+ID: f522178a-7319-4d6d-8422-f8e31395981e | Code: 105 | Name: Inventory | Type: view | Tenant: 87d8d9fd-9bfc-456f-8018-8d28fadadf28
+ID: 508b8ee6-320f-45cb-8bf7-1dfbbdcef5dd | Code: 105001 | Name: Raw Materials | Type: regular | Tenant: 87d8d9fd-9bfc-456f-8018-8d28fadadf28
+ID: 83588735-263b-4cf2-a568-6a0a410f3a1b | Code: 105001 | Name: Raw Materials | Type: regular | Tenant: 5c0e354c-c157-427f-a8fc-bcb0b8ec3157
+ID: e45178e0-992b-48d8-9b5e-7f8355fabd1d | Code: 105001 | Name: Raw Materials | Type: regular | Tenant: 2f546ea8-b12f-4d15-bbdb-9650412fa361
+ID: fb0078ac-2639-4a56-a837-a429e05908fb | Code: 105001 | Name: Raw Materials | Type: regular | Tenant: 2481cb02-57c2-4380-8f64-482e8bb648a5
+ID: a3365e3e-fc6e-47a8-b4c1-4ac17777b7eb | Code: 105001 | Name: Inventory - Raw Materials | Type: asset | Tenant: 93630a4c-4621-45a8-9fb6-4559ea8dcd08
+ID: 31ed4a77-a252-4c3c-ab16-94b2ae8f3f37 | Code: 105001 | Name: Inventory - cairo warehouse | Type: regular | Tenant: c297f546-9a54-43b3-9c59-20c26a212e8e
+ID: b8f6e151-92d4-4fbe-8ed6-8301da4f5449 | Code: 105001 | Name: Inventory - giza | Type: regular | Tenant: 4650dc66-6c8d-4cc9-af10-809f6da948d6
+ID: febde2ad-8549-4a0c-b692-8909819ac646 | Code: 105001 | Name: Inventory - ready sale product | Type: regular | Tenant: c979c23f-d689-47d1-998d-ff53ff213474
+ID: 98fe63b3-8185-4d45-956d-0cd7d6e97c24 | Code: 105001 | Name: Raw Materials | Type: regular | Tenant: 0f7186cf-d40c-4569-b1f3-88fd935821a8
+ID: e3ffb045-7f3c-455a-94ed-bc51ceadbe89 | Code: 105002 | Name: Finished Goods | Type: regular | Tenant: 0f7186cf-d40c-4569-b1f3-88fd935821a8
+ID: e352d8d7-d23a-4129-a387-5b801d5d55b5 | Code: 105002 | Name: Finished Goods | Type: regular | Tenant: 87d8d9fd-9bfc-456f-8018-8d28fadadf28
+ID: fd2c0e43-9bca-48e6-81fd-1ef40fdb1542 | Code: 105002 | Name: Inventory - Test Warehouse e8a7e772 | Type: regular | Tenant: 93630a4c-4621-45a8-9fb6-4559ea8dcd08
+ID: 5086a7b9-58e4-46b7-8f76-22a63c6b9c69 | Code: 105002 | Name: Finished Goods | Type: regular | Tenant: 5c0e354c-c157-427f-a8fc-bcb0b8ec3157
+ID: 3e5287a3-dc71-4061-bc95-5efc9d6198ef | Code: 105002 | Name: Finished Goods | Type: regular | Tenant: 2f546ea8-b12f-4d15-bbdb-9650412fa361
+ID: b26c6afe-6691-4ad1-bef9-22c741081656 | Code: 105002 | Name: Finished Goods | Type: regular | Tenant: 2481cb02-57c2-4380-8f64-482e8bb648a5
+ID: 58d78d43-068d-4989-b244-f34573a3af38 | Code: 105003 | Name: Inventory - naser city | Type: regular | Tenant: 2f546ea8-b12f-4d15-bbdb-9650412fa361
+ID: 6cf12adb-2740-4aba-b1e5-f9d0e9edcd86 | Code: 105003 | Name: Inventory - w1 | Type: regular | Tenant: 5c0e354c-c157-427f-a8fc-bcb0b8ec3157
+ID: b9bf24ed-60f9-4af2-89a2-f037461b99d2 | Code: 105003 | Name: Inventory - cairo 1 | Type: regular | Tenant: 2481cb02-57c2-4380-8f64-482e8bb648a5
+ID: cbeca8b5-6717-4ae5-919c-a028d3ea518f | Code: 105003 | Name: Inventory - banha | Type: regular | Tenant: 0f7186cf-d40c-4569-b1f3-88fd935821a8
+ID: 6cf4b846-bff6-42d1-8162-ab1a81cdaa50 | Code: 105003 | Name: Inventory - cario | Type: regular | Tenant: 87d8d9fd-9bfc-456f-8018-8d28fadadf28
+ID: f04f2920-82e8-47eb-b33d-22060cd69172 | Code: 105003 | Name: Inventory - cairo | Type: regular | Tenant: 93630a4c-4621-45a8-9fb6-4559ea8dcd08
+ID: 896e5dda-5d81-4a10-abe7-1fb5555f2bce | Code: 105004 | Name: Inventory - w2 | Type: regular | Tenant: 5c0e354c-c157-427f-a8fc-bcb0b8ec3157
+ID: 969c4806-b93b-4d3d-a5a4-8d4d6303ce41 | Code: 105004 | Name: Inventory - products ready for sale | Type: regular | Tenant: 2481cb02-57c2-4380-8f64-482e8bb648a5
+ID: 74aceb0d-8fe5-4d21-9011-87b1109edd6b | Code: 106 | Name: Accounts Receivable | Type: view | Tenant: 0f7186cf-d40c-4569-b1f3-88fd935821a8
+ID: cbcf904b-444a-4914-ab23-b479cc882ef6 | Code: 106 | Name: Accounts Receivable | Type: view | Tenant: 5c0e354c-c157-427f-a8fc-bcb0b8ec3157
+ID: 4c42de41-9f31-460b-a1bd-c7aae3768432 | Code: 106 | Name: Accounts Receivable | Type: view | Tenant: 87d8d9fd-9bfc-456f-8018-8d28fadadf28
+ID: 2f5edae3-1eb7-4a69-b26a-c17afb5b3441 | Code: 106 | Name: Accounts Receivable | Type: asset | Tenant: 93630a4c-4621-45a8-9fb6-4559ea8dcd08
+ID: 7fdc2468-6634-46bc-9d28-271ec5368939 | Code: 106 | Name: Accounts Receivable | Type: view | Tenant: 2481cb02-57c2-4380-8f64-482e8bb648a5
+ID: 6ea71490-ef20-425c-a1fd-9d899ec0ccf4 | Code: 106 | Name: Accounts Receivable | Type: view | Tenant: 2f546ea8-b12f-4d15-bbdb-9650412fa361
+ID: c3f0d8f9-2dd0-4f25-9a87-386a4e85d252 | Code: 106001 | Name: Trade Receivables | Type: receivable | Tenant: 0f7186cf-d40c-4569-b1f3-88fd935821a8
+ID: 558c19ec-7910-4144-9315-2a1cb5a07d51 | Code: 106001 | Name: Trade Receivables | Type: receivable | Tenant: 2f546ea8-b12f-4d15-bbdb-9650412fa361
+ID: 44019fc6-4367-48b0-a0cf-22609cdf1cd0 | Code: 106001 | Name: Trade Receivables | Type: receivable | Tenant: 5c0e354c-c157-427f-a8fc-bcb0b8ec3157
+ID: 876edfc9-4bd4-4253-91a3-bbd1adbb2a34 | Code: 106001 | Name: Trade Receivable | Type: receivable | Tenant: 93630a4c-4621-45a8-9fb6-4559ea8dcd08
+ID: 2688234b-7670-4a35-9988-78c3444516b3 | Code: 106001 | Name: Trade Receivables | Type: receivable | Tenant: 87d8d9fd-9bfc-456f-8018-8d28fadadf28
+ID: 76be4dd0-4855-4d63-a1d1-21ad0e861e8f | Code: 106001 | Name: Trade Receivables | Type: receivable | Tenant: 2481cb02-57c2-4380-8f64-482e8bb648a5
+ID: 3fb3d438-cb46-4fa3-a997-ffb665edeec4 | Code: 106002 | Name: mostafa | Type: receivable | Tenant: 5c0e354c-c157-427f-a8fc-bcb0b8ec3157
+ID: 0c92eaaf-e06c-4746-9cae-03522c07be88 | Code: 106002 | Name: Test Client e0907e | Type: receivable | Tenant: 93630a4c-4621-45a8-9fb6-4559ea8dcd08
+ID: 36756f5a-b327-4395-9a92-62cb28d62304 | Code: 106002 | Name: ehab | Type: receivable | Tenant: 2481cb02-57c2-4380-8f64-482e8bb648a5
+ID: 323656a7-cf42-4aac-b5d8-80bc0a1ed561 | Code: 106003 | Name: hassan | Type: receivable | Tenant: 2481cb02-57c2-4380-8f64-482e8bb648a5
+ID: 4e29056f-7f3e-456a-a3a3-df76a4ed5e0e | Code: 108 | Name: Cash & Banks | Type: view | Tenant: 5c0e354c-c157-427f-a8fc-bcb0b8ec3157
+ID: 66025e17-0e3b-4369-bc85-8723597b785d | Code: 108 | Name: Cash & Banks | Type: view | Tenant: 2f546ea8-b12f-4d15-bbdb-9650412fa361
+ID: 384e4ad2-43ac-428c-8e65-7a7c9189e032 | Code: 108 | Name: Cash & Banks | Type: view | Tenant: 2481cb02-57c2-4380-8f64-482e8bb648a5
+ID: ae8a0992-5d42-4d36-9801-e1dfdbb4ee1f | Code: 108 | Name: Cash & Banks | Type: view | Tenant: 87d8d9fd-9bfc-456f-8018-8d28fadadf28
+ID: 30b57ffb-792a-4ff3-aa16-e997dfd4f661 | Code: 108 | Name: Cash & Banks | Type: view | Tenant: 0f7186cf-d40c-4569-b1f3-88fd935821a8
+ID: 76dfc7d6-def7-49f0-8bc0-7c5b00bbc736 | Code: 108001 | Name: Cash on Hand | Type: liquidity | Tenant: 2481cb02-57c2-4380-8f64-482e8bb648a5
+ID: 93cf9cb3-eb5f-4919-a6cb-01b20a6ef133 | Code: 108001 | Name: Cash on Hand | Type: liquidity | Tenant: 87d8d9fd-9bfc-456f-8018-8d28fadadf28
+ID: c3db45e1-47ad-4800-bd01-431eb1836863 | Code: 108001 | Name: Cash on Hand | Type: liquidity | Tenant: 2f546ea8-b12f-4d15-bbdb-9650412fa361
+ID: 54db4c28-e109-44eb-a6c4-8a9500ae76a5 | Code: 108001 | Name: Cash on Hand | Type: liquidity | Tenant: 5c0e354c-c157-427f-a8fc-bcb0b8ec3157
+ID: ed94a5e0-6b26-47f9-957d-025363c7274d | Code: 108001 | Name: Cash | Type: liquidity | Tenant: 93630a4c-4621-45a8-9fb6-4559ea8dcd08
+ID: d30ea0a5-33c7-472f-821d-52c484adbbe8 | Code: 108001 | Name: Cash on Hand | Type: liquidity | Tenant: 0f7186cf-d40c-4569-b1f3-88fd935821a8
+ID: a5697d05-4a81-43e1-856e-2b8ee3675ea1 | Code: 108002 | Name: Bank - EGP | Type: liquidity | Tenant: 2481cb02-57c2-4380-8f64-482e8bb648a5
+ID: af82fe21-0b43-42a0-a71f-ca6488c40d41 | Code: 108002 | Name: Bank - EGP | Type: liquidity | Tenant: 87d8d9fd-9bfc-456f-8018-8d28fadadf28
+ID: a5c84c28-d688-4aa3-b060-db8c38fb0962 | Code: 108002 | Name: Bank - EGP | Type: liquidity | Tenant: 5c0e354c-c157-427f-a8fc-bcb0b8ec3157
+ID: 033e65b6-5fbf-417c-b1dc-58ef482d1db9 | Code: 108002 | Name: Bank - EGP | Type: liquidity | Tenant: 2f546ea8-b12f-4d15-bbdb-9650412fa361
+ID: 1da21a5e-6fc2-4b20-abbe-5705e1ae9568 | Code: 108002 | Name: Bank - EGP | Type: liquidity | Tenant: 0f7186cf-d40c-4569-b1f3-88fd935821a8
+ID: ccc497cd-4a1a-4cb2-af2e-d57795c25766 | Code: 108002 | Name: Bank | Type: liquidity | Tenant: 93630a4c-4621-45a8-9fb6-4559ea8dcd08
+ID: aee07b21-9d48-4992-a973-83dbfb367863 | Code: 108003 | Name: Bank - USD | Type: liquidity | Tenant: 2481cb02-57c2-4380-8f64-482e8bb648a5
+ID: 5fbd82ff-63d1-4d04-976f-28dccd4ed9fc | Code: 108003 | Name: Bank - USD | Type: liquidity | Tenant: 2f546ea8-b12f-4d15-bbdb-9650412fa361
+ID: 82f1b9f9-1c17-4e0b-bc18-cd13f4c91545 | Code: 108003 | Name: Bank - USD | Type: liquidity | Tenant: 0f7186cf-d40c-4569-b1f3-88fd935821a8
+ID: ef8ddf42-31d9-4889-b923-7fc87d1529eb | Code: 108003 | Name: Bank - USD | Type: liquidity | Tenant: 5c0e354c-c157-427f-a8fc-bcb0b8ec3157
+ID: 183ff287-8179-47af-9855-2a6aa5460205 | Code: 108003 | Name: Bank - USD | Type: liquidity | Tenant: 87d8d9fd-9bfc-456f-8018-8d28fadadf28
+ID: 41611fe6-706f-4ebf-8244-b20329c5c5f4 | Code: 108999 | Name: Debug Bank | Type: liquidity | Tenant: 93630a4c-4621-45a8-9fb6-4559ea8dcd08
+ID: 0df4bf3e-2bcb-4a78-afdc-2606ee834a03 | Code: 2 | Name: Liabilities & Equity | Type: view | Tenant: 5c0e354c-c157-427f-a8fc-bcb0b8ec3157
+ID: d6c3fcb0-29b3-497e-8018-768d1454fded | Code: 2 | Name: Liabilities & Equity | Type: view | Tenant: 0f7186cf-d40c-4569-b1f3-88fd935821a8
+ID: 8446df10-fb60-4cff-bcd2-db6072ac8098 | Code: 2 | Name: Liabilities & Equity | Type: view | Tenant: 87d8d9fd-9bfc-456f-8018-8d28fadadf28
+ID: c60ac625-bfce-4829-a439-4130c27e14d5 | Code: 2 | Name: Liabilities & Equity | Type: view | Tenant: 2f546ea8-b12f-4d15-bbdb-9650412fa361
+ID: b11b03f3-8fed-41b9-9103-8b7f7c3a85ed | Code: 2 | Name: Liabilities & Equity | Type: view | Tenant: 2481cb02-57c2-4380-8f64-482e8bb648a5
+ID: 2924e1f0-9a1d-44ac-a076-34ebac427d48 | Code: 201 | Name: Capital | Type: payable | Tenant: 2481cb02-57c2-4380-8f64-482e8bb648a5
+ID: 92daeed6-8527-4c3c-97ab-fa8d97da7e43 | Code: 201 | Name: Capital | Type: payable | Tenant: 87d8d9fd-9bfc-456f-8018-8d28fadadf28
+ID: 6cba4508-64de-4f2b-8f5a-b063fb314259 | Code: 201 | Name: Capital | Type: payable | Tenant: 2f546ea8-b12f-4d15-bbdb-9650412fa361
+ID: 2447b05f-ccbe-4240-a258-cea7a7cb257a | Code: 201 | Name: Capital | Type: payable | Tenant: 0f7186cf-d40c-4569-b1f3-88fd935821a8
+ID: dbe4f7fc-a6b8-4bc4-b05f-171b71053f04 | Code: 201 | Name: Capital | Type: view | Tenant: 5c0e354c-c157-427f-a8fc-bcb0b8ec3157
+ID: c94be643-b7f4-4c9d-81cc-5b949b1c548c | Code: 201001 | Name: Paid-in Capital | Type: regular | Tenant: 5c0e354c-c157-427f-a8fc-bcb0b8ec3157
+ID: 2471cf0e-2904-442f-8693-d5fdeb30e219 | Code: 201001 | Name: Paid-in Capital | Type: payable | Tenant: 0f7186cf-d40c-4569-b1f3-88fd935821a8
+ID: 5698dfa3-92d1-49ed-823e-dc53409fc003 | Code: 201001 | Name: Paid-in Capital | Type: payable | Tenant: 2481cb02-57c2-4380-8f64-482e8bb648a5
+ID: 328f2257-0478-4a19-b055-8dedeb8ba1d3 | Code: 201001 | Name: Paid-in Capital | Type: payable | Tenant: 2f546ea8-b12f-4d15-bbdb-9650412fa361
+ID: 4432e43c-5976-4ddb-8779-2bbc9b313538 | Code: 201001 | Name: Paid-in Capital | Type: payable | Tenant: 87d8d9fd-9bfc-456f-8018-8d28fadadf28
+ID: 3d582256-ed00-4cdd-a2e0-e40057b85d35 | Code: 201002 | Name: watch vendor | Type: payable | Tenant: 5c0e354c-c157-427f-a8fc-bcb0b8ec3157
+ID: 142d48f9-b1de-4ebc-a137-1704c0731d8e | Code: 201002 | Name: x3 vendor | Type: payable | Tenant: 2481cb02-57c2-4380-8f64-482e8bb648a5
+ID: 10cf89ec-8a02-4b49-9d2c-e3f3f6f2b15a | Code: 201003 | Name: ali | Type: payable | Tenant: 2481cb02-57c2-4380-8f64-482e8bb648a5
+ID: 5c513442-96a5-46cd-af83-a661ba899965 | Code: 201999 | Name: Debug Liability | Type: payable | Tenant: 93630a4c-4621-45a8-9fb6-4559ea8dcd08
+ID: 8c1cb744-6e9a-4580-a7fa-e51697aa9fd0 | Code: 204 | Name: Retained Earnings | Type: view | Tenant: 0f7186cf-d40c-4569-b1f3-88fd935821a8
+ID: 47502d77-4bf9-4a12-a40a-5a7aaa9a74e7 | Code: 204 | Name: Retained Earnings | Type: view | Tenant: 2f546ea8-b12f-4d15-bbdb-9650412fa361
+ID: 1fe49e57-e4a0-4c93-af0f-cfde71240321 | Code: 204 | Name: Retained Earnings | Type: view | Tenant: 87d8d9fd-9bfc-456f-8018-8d28fadadf28
+ID: 03e7e773-28f8-44fc-8ae4-3d9818f1bc16 | Code: 204 | Name: Retained Earnings | Type: view | Tenant: 2481cb02-57c2-4380-8f64-482e8bb648a5
+ID: 901bbc9a-c7d9-47a7-b76c-1d97a3c0bdf7 | Code: 204 | Name: Retained Earnings | Type: view | Tenant: 5c0e354c-c157-427f-a8fc-bcb0b8ec3157
+ID: 9ff3216b-acc7-45b6-b2c9-3d991c708db1 | Code: 204001 | Name: Accumulated Profit/Loss | Type: regular | Tenant: 2481cb02-57c2-4380-8f64-482e8bb648a5
+ID: df097a58-1e6b-4b1b-81c5-28491f89ac59 | Code: 204001 | Name: Accumulated Profit/Loss | Type: regular | Tenant: 0f7186cf-d40c-4569-b1f3-88fd935821a8
+ID: 93584b97-fb92-4d28-b4d7-5b7b72c93647 | Code: 204001 | Name: Accumulated Profit/Loss | Type: regular | Tenant: 5c0e354c-c157-427f-a8fc-bcb0b8ec3157
+ID: 2ec23ed2-d39e-48ea-a7b2-fdf9aa94521d | Code: 204001 | Name: Accumulated Profit/Loss | Type: regular | Tenant: 2f546ea8-b12f-4d15-bbdb-9650412fa361
+ID: c1e298db-4a62-4a29-9447-474e3fe4710c | Code: 204001 | Name: Accumulated Profit/Loss | Type: regular | Tenant: 87d8d9fd-9bfc-456f-8018-8d28fadadf28
+ID: 9484119c-bb78-4b93-8943-e5a29728dd28 | Code: 205 | Name: Accounts Payable | Type: view | Tenant: 2f546ea8-b12f-4d15-bbdb-9650412fa361
+ID: 080febf1-3cfa-46e4-ae9c-099810ce4d30 | Code: 205 | Name: Accounts Payable | Type: view | Tenant: 0f7186cf-d40c-4569-b1f3-88fd935821a8
+ID: 5454ff6e-be27-402b-acc2-2ea8447ba540 | Code: 205 | Name: Accounts Payable | Type: view | Tenant: 5c0e354c-c157-427f-a8fc-bcb0b8ec3157
+ID: c5239dbe-480f-404e-9c4a-139dc2d0ae2c | Code: 205 | Name: Accounts Payable | Type: view | Tenant: 2481cb02-57c2-4380-8f64-482e8bb648a5
+ID: ea2d7026-1a6d-4870-bc8f-3a7839bfb3b4 | Code: 205 | Name: Accounts Payable | Type: view | Tenant: 87d8d9fd-9bfc-456f-8018-8d28fadadf28
+ID: 0bc034cd-2dc2-433f-9173-0300c9a11c7f | Code: 205001 | Name: Trade Payables | Type: payable | Tenant: 0f7186cf-d40c-4569-b1f3-88fd935821a8
+ID: 64b8aa0d-ba39-4065-9266-034d2163c3d1 | Code: 205001 | Name: Trade Payables | Type: payable | Tenant: 2f546ea8-b12f-4d15-bbdb-9650412fa361
+ID: 812c308f-5c82-412a-a638-9db0556a6b45 | Code: 205001 | Name: Trade Payables | Type: payable | Tenant: 5c0e354c-c157-427f-a8fc-bcb0b8ec3157
+ID: c1f3cb52-d0cf-4819-9dc0-548265cd0e97 | Code: 205001 | Name: Trade Payables | Type: payable | Tenant: 2481cb02-57c2-4380-8f64-482e8bb648a5
+ID: c3488169-ece0-4dac-b008-222ed6b6a42a | Code: 205001 | Name: Trade Payable | Type: payable | Tenant: 93630a4c-4621-45a8-9fb6-4559ea8dcd08
+ID: 1301c12e-f646-49fd-a2f7-5846eb19044e | Code: 205001 | Name: Trade Payables | Type: payable | Tenant: 87d8d9fd-9bfc-456f-8018-8d28fadadf28
+ID: 4a1d7bfa-2ef3-4d8a-b1ed-56cdad18746a | Code: 206 | Name: Tax Authority | Type: view | Tenant: 0f7186cf-d40c-4569-b1f3-88fd935821a8
+ID: 94146ca3-faf0-4f4b-9b2f-6c3ae59be419 | Code: 206 | Name: Tax Authority | Type: view | Tenant: 2f546ea8-b12f-4d15-bbdb-9650412fa361
+ID: ceb0d1d0-0327-47cf-bd42-8a3efb8e451d | Code: 206 | Name: Tax Authority | Type: view | Tenant: 87d8d9fd-9bfc-456f-8018-8d28fadadf28
+ID: 598849be-5af7-40ec-876d-6b02c8693009 | Code: 206 | Name: Tax Authority | Type: view | Tenant: 5c0e354c-c157-427f-a8fc-bcb0b8ec3157
+ID: 0acc9df8-075e-4ba1-9766-d61153df9fd0 | Code: 206 | Name: Tax Authority | Type: view | Tenant: 2481cb02-57c2-4380-8f64-482e8bb648a5
+ID: ec42ef5f-d4f8-454e-ac06-a50c29df8f14 | Code: 206001 | Name: VAT Payable | Type: regular | Tenant: 5c0e354c-c157-427f-a8fc-bcb0b8ec3157
+ID: c3605e14-bbfb-460d-8fed-1bc23aa59f1a | Code: 206001 | Name: VAT Payable | Type: regular | Tenant: 0f7186cf-d40c-4569-b1f3-88fd935821a8
+ID: bd7fba6d-599b-4866-9382-87a5b3e33acc | Code: 206001 | Name: VAT Payable | Type: regular | Tenant: 87d8d9fd-9bfc-456f-8018-8d28fadadf28
+ID: b1ce344e-c8f1-46e2-a3d0-b878a5e2c4b8 | Code: 206001 | Name: VAT Payable | Type: regular | Tenant: 2481cb02-57c2-4380-8f64-482e8bb648a5
+ID: 645993bc-ce60-4325-8068-c6a6e15a26b9 | Code: 206001 | Name: VAT Payable | Type: regular | Tenant: 2f546ea8-b12f-4d15-bbdb-9650412fa361
+ID: d3abb6b0-becd-4f98-a5d8-39662fa5cc71 | Code: 206002 | Name: WHT Payable | Type: regular | Tenant: 87d8d9fd-9bfc-456f-8018-8d28fadadf28
+ID: 1fbf7421-1d8e-44d1-b0bc-1acce6c4b03c | Code: 206002 | Name: WHT Payable | Type: regular | Tenant: 5c0e354c-c157-427f-a8fc-bcb0b8ec3157
+ID: 96e7f4ad-f80c-4c56-8d4a-4431f365b915 | Code: 206002 | Name: WHT Payable | Type: regular | Tenant: 2f546ea8-b12f-4d15-bbdb-9650412fa361
+ID: 38355e18-3ddb-4c8d-8a37-d3e2376b6b6f | Code: 206002 | Name: WHT Payable | Type: regular | Tenant: 2481cb02-57c2-4380-8f64-482e8bb648a5
+ID: 8d06e066-f144-4ee5-bb1f-b33093aa160e | Code: 206002 | Name: WHT Payable | Type: regular | Tenant: 0f7186cf-d40c-4569-b1f3-88fd935821a8
+ID: eb2ca16c-3d10-444d-8830-5d1a467f942f | Code: 3 | Name: Expenses | Type: view | Tenant: 87d8d9fd-9bfc-456f-8018-8d28fadadf28
+ID: 60f34b2a-2cda-42e5-a1f4-71f73d8a719d | Code: 3 | Name: Expenses | Type: view | Tenant: 2481cb02-57c2-4380-8f64-482e8bb648a5
+ID: ab3794b2-dfaf-4da1-bbd4-42c2c7552237 | Code: 3 | Name: Expenses | Type: view | Tenant: 0f7186cf-d40c-4569-b1f3-88fd935821a8
+ID: 8a85ed47-f12c-4705-8f28-60a27770c2af | Code: 3 | Name: Expenses | Type: view | Tenant: 5c0e354c-c157-427f-a8fc-bcb0b8ec3157
+ID: 1550d5ff-158d-4048-8aa8-b2b49330bc6d | Code: 3 | Name: Expenses | Type: view | Tenant: 2f546ea8-b12f-4d15-bbdb-9650412fa361
+ID: 7b638751-f35a-4c74-9cbe-1df123c4885a | Code: 301 | Name: Cost of Goods Sold | Type: view | Tenant: 2481cb02-57c2-4380-8f64-482e8bb648a5
+ID: 10261ad9-8f06-4a65-969b-f88db199430e | Code: 301 | Name: Cost of Goods Sold | Type: view | Tenant: 5c0e354c-c157-427f-a8fc-bcb0b8ec3157
+ID: d1416389-055b-4c7e-9603-6327c01fe550 | Code: 301 | Name: Cost of Goods Sold | Type: view | Tenant: 0f7186cf-d40c-4569-b1f3-88fd935821a8
+ID: 6dfea09f-ea1c-4368-81d3-5fcd5ef484c3 | Code: 301 | Name: Cost of Goods Sold | Type: view | Tenant: 2f546ea8-b12f-4d15-bbdb-9650412fa361
+ID: 6679718c-c4e8-4036-9ed6-e6916e973d59 | Code: 301 | Name: Cost of Goods Sold | Type: view | Tenant: 87d8d9fd-9bfc-456f-8018-8d28fadadf28
+ID: 4f520595-d4cc-40e0-aed0-766cf8b99ef7 | Code: 301001 | Name: COGS - Products | Type: regular | Tenant: 5c0e354c-c157-427f-a8fc-bcb0b8ec3157
+ID: 2abbf7a8-cd74-4d33-b322-a02df3dfda37 | Code: 301001 | Name: COGS - Products | Type: regular | Tenant: 2481cb02-57c2-4380-8f64-482e8bb648a5
+ID: 9894f0c5-7dad-4f92-8a01-05012fe0cca9 | Code: 301001 | Name: COGS - Products | Type: regular | Tenant: 2f546ea8-b12f-4d15-bbdb-9650412fa361
+ID: 6865099c-cfa3-4493-943c-bdcc3468c7df | Code: 301001 | Name: COGS - Products | Type: regular | Tenant: 0f7186cf-d40c-4569-b1f3-88fd935821a8
+ID: 69fa557e-ca2e-4371-8709-7164b8d4ed15 | Code: 301001 | Name: COGS - Products | Type: regular | Tenant: 87d8d9fd-9bfc-456f-8018-8d28fadadf28
+ID: d57be59c-c158-4b3c-957b-9627ba86de47 | Code: 301999 | Name: Debug Expense | Type: regular | Tenant: 93630a4c-4621-45a8-9fb6-4559ea8dcd08
+ID: ebe92aaf-e01e-4772-822e-bcc213f99ef2 | Code: 302 | Name: G&A Expenses | Type: view | Tenant: 2f546ea8-b12f-4d15-bbdb-9650412fa361
+ID: a81a1a2f-2284-474c-aed4-cd179ec0d4de | Code: 302 | Name: G&A Expenses | Type: view | Tenant: 2481cb02-57c2-4380-8f64-482e8bb648a5
+ID: 2218a495-07bb-4b79-b860-e22abf9ffee9 | Code: 302 | Name: G&A Expenses | Type: view | Tenant: 5c0e354c-c157-427f-a8fc-bcb0b8ec3157
+ID: 19221659-c514-4a80-9268-a27a395e53d1 | Code: 302 | Name: G&A Expenses | Type: view | Tenant: 87d8d9fd-9bfc-456f-8018-8d28fadadf28
+ID: 9344212a-d5d5-40be-8505-16ee67f4d8eb | Code: 302 | Name: G&A Expenses | Type: view | Tenant: 0f7186cf-d40c-4569-b1f3-88fd935821a8
+ID: 687b3ae5-9560-4b38-82a6-7248a620d40d | Code: 302001 | Name: Rent Expense | Type: regular | Tenant: 87d8d9fd-9bfc-456f-8018-8d28fadadf28
+ID: 7c48f813-71d7-4a98-ab66-422d2c49d940 | Code: 302001 | Name: Rent Expense | Type: regular | Tenant: 5c0e354c-c157-427f-a8fc-bcb0b8ec3157
+ID: 07947a4b-dd18-4d87-b7f4-3a4de88a8f8d | Code: 302001 | Name: Rent Expense | Type: regular | Tenant: 0f7186cf-d40c-4569-b1f3-88fd935821a8
+ID: a8578c71-08ae-4e7e-a204-a34f57b9c73b | Code: 302001 | Name: Rent Expense | Type: regular | Tenant: 2f546ea8-b12f-4d15-bbdb-9650412fa361
+ID: be03819f-d82c-4404-86e3-0f2f43d74653 | Code: 302001 | Name: Rent Expense | Type: regular | Tenant: 2481cb02-57c2-4380-8f64-482e8bb648a5
+ID: 6ff13063-2833-4a85-b8a3-db54111061ac | Code: 302002 | Name: Utilities | Type: regular | Tenant: 2f546ea8-b12f-4d15-bbdb-9650412fa361
+ID: e14594a4-ddab-4441-a1b1-24380e5d6178 | Code: 302002 | Name: Utilities | Type: regular | Tenant: 87d8d9fd-9bfc-456f-8018-8d28fadadf28
+ID: d1049cac-1fba-4e27-9a30-2000d9fa4862 | Code: 302002 | Name: Utilities | Type: regular | Tenant: 5c0e354c-c157-427f-a8fc-bcb0b8ec3157
+ID: 57b78360-5fdf-42de-a320-8009414b9d7c | Code: 302002 | Name: Utilities | Type: regular | Tenant: 2481cb02-57c2-4380-8f64-482e8bb648a5
+ID: 01cafbed-e925-4167-8dca-dda1877179b5 | Code: 302002 | Name: Utilities | Type: regular | Tenant: 0f7186cf-d40c-4569-b1f3-88fd935821a8
+ID: b157617b-0476-4fb9-b47b-9d6d62253d73 | Code: 302003 | Name: test | Type: regular | Tenant: 2f546ea8-b12f-4d15-bbdb-9650412fa361
+ID: 0a5ad1f9-3c2e-4407-a324-b946ed3522bd | Code: 303 | Name: Selling & Marketing | Type: view | Tenant: 5c0e354c-c157-427f-a8fc-bcb0b8ec3157
+ID: c51026cd-aa03-43e4-8dd1-6eb60c777904 | Code: 303 | Name: Selling & Marketing | Type: view | Tenant: 2481cb02-57c2-4380-8f64-482e8bb648a5
+ID: a237911d-73b0-4c02-8b55-991917162c22 | Code: 303 | Name: Selling & Marketing | Type: view | Tenant: 2f546ea8-b12f-4d15-bbdb-9650412fa361
+ID: c5a0cf0c-d745-42ad-b718-98cbe7b58c81 | Code: 303 | Name: Selling & Marketing | Type: view | Tenant: 0f7186cf-d40c-4569-b1f3-88fd935821a8
+ID: a3c0094b-8fd2-4ce3-bd79-b5dedf6ef66f | Code: 303 | Name: Selling & Marketing | Type: view | Tenant: 87d8d9fd-9bfc-456f-8018-8d28fadadf28
+ID: d11b2980-2d18-441e-b863-ce3ea7734791 | Code: 304 | Name: Salaries & Wages | Type: view | Tenant: 2481cb02-57c2-4380-8f64-482e8bb648a5
+ID: cd8dcf9f-44ee-4fa5-8d95-d781ade6065e | Code: 304 | Name: Salaries & Wages | Type: view | Tenant: 2f546ea8-b12f-4d15-bbdb-9650412fa361
+ID: 91085e56-df8c-485e-abf6-2ef86b3d68be | Code: 304 | Name: Salaries & Wages | Type: view | Tenant: 0f7186cf-d40c-4569-b1f3-88fd935821a8
+ID: aa93f06c-1a03-4ba3-8b6e-a11d92376268 | Code: 304 | Name: Salaries & Wages | Type: view | Tenant: 87d8d9fd-9bfc-456f-8018-8d28fadadf28
+ID: a4152637-0a2c-4705-ac37-ce54df5ddb49 | Code: 304 | Name: Salaries & Wages | Type: view | Tenant: 5c0e354c-c157-427f-a8fc-bcb0b8ec3157
+ID: 40e208c8-ec31-4075-87fc-d4bf505c445d | Code: 304001 | Name: Salaries Expense | Type: regular | Tenant: 2f546ea8-b12f-4d15-bbdb-9650412fa361
+ID: 999c083d-0ed2-402f-8a57-f2d1c4fd999e | Code: 304001 | Name: Salaries Expense | Type: regular | Tenant: 2481cb02-57c2-4380-8f64-482e8bb648a5
+ID: 64d89bcf-3642-48ba-aaf0-7e0338a26a2c | Code: 304001 | Name: Salaries Expense | Type: regular | Tenant: 5c0e354c-c157-427f-a8fc-bcb0b8ec3157
+ID: 0e7f02f4-ff98-4b26-aab4-262a4bd36192 | Code: 304001 | Name: Salaries Expense | Type: regular | Tenant: 0f7186cf-d40c-4569-b1f3-88fd935821a8
+ID: 4fb53ca1-fc2e-4c6b-86c6-2de173d351d5 | Code: 304001 | Name: Salaries Expense | Type: regular | Tenant: 87d8d9fd-9bfc-456f-8018-8d28fadadf28
+ID: 1832d11d-ebc6-42d1-8ea9-842ab05b441a | Code: 4 | Name: Revenues | Type: view | Tenant: 2481cb02-57c2-4380-8f64-482e8bb648a5
+ID: 706d9c27-773f-4d3f-81e3-7299f46a623c | Code: 4 | Name: Revenues | Type: view | Tenant: 0f7186cf-d40c-4569-b1f3-88fd935821a8
+ID: fdfd1381-95b7-4ea3-994d-17440036db34 | Code: 4 | Name: Revenues | Type: view | Tenant: 87d8d9fd-9bfc-456f-8018-8d28fadadf28
+ID: 802644e3-800f-4b61-a8d3-bc86e5459fee | Code: 4 | Name: Revenues | Type: view | Tenant: 5c0e354c-c157-427f-a8fc-bcb0b8ec3157
+ID: e2fab729-0aa3-45d5-a2c5-77b7aba9b6d7 | Code: 4 | Name: Revenues | Type: view | Tenant: 2f546ea8-b12f-4d15-bbdb-9650412fa361
+ID: 314a8ee4-4e08-462c-bde6-b9167ef893c0 | Code: 401 | Name: Sales Revenue | Type: view | Tenant: 5c0e354c-c157-427f-a8fc-bcb0b8ec3157
+ID: 4ce3eacd-cda9-448b-ad53-694addaa4c9d | Code: 401 | Name: Sales Revenue | Type: view | Tenant: 0f7186cf-d40c-4569-b1f3-88fd935821a8
+ID: fab19de8-1bad-46fe-a222-2eebd395dc95 | Code: 401 | Name: Sales Revenue | Type: view | Tenant: 87d8d9fd-9bfc-456f-8018-8d28fadadf28
+ID: 878b7e19-db7a-42a7-8385-b2b9989bb614 | Code: 401 | Name: Sales Revenue | Type: view | Tenant: 2481cb02-57c2-4380-8f64-482e8bb648a5
+ID: 0fbce75c-713f-42f5-9b3a-ea19526bb9d8 | Code: 401 | Name: Sales Revenue | Type: view | Tenant: 2f546ea8-b12f-4d15-bbdb-9650412fa361
+ID: 4dd821f1-3067-4f56-b9d4-1ddfd6c73c73 | Code: 401001 | Name: Product Sales | Type: regular | Tenant: 0f7186cf-d40c-4569-b1f3-88fd935821a8
+ID: c2fa148e-b6e2-4268-9b34-8fd54a02d1d4 | Code: 401001 | Name: Product Sales | Type: regular | Tenant: 87d8d9fd-9bfc-456f-8018-8d28fadadf28
+ID: 336fbc57-92de-4d0c-b173-300875339525 | Code: 401001 | Name: Product Sales | Type: regular | Tenant: 2f546ea8-b12f-4d15-bbdb-9650412fa361
+ID: 10121a30-799c-4f3a-b16f-e1be2c31c54b | Code: 401001 | Name: Product Sales | Type: regular | Tenant: 2481cb02-57c2-4380-8f64-482e8bb648a5
+ID: 7675ac7b-e8ed-437f-9c6e-0534d7130ee0 | Code: 401001 | Name: Product Sales | Type: regular | Tenant: 5c0e354c-c157-427f-a8fc-bcb0b8ec3157
+ID: a40b2b32-5667-4183-b712-f353c879152b | Code: 401002 | Name: Service Revenue | Type: regular | Tenant: 87d8d9fd-9bfc-456f-8018-8d28fadadf28
+ID: ba65ae2f-2872-4000-8664-d09b39933268 | Code: 401002 | Name: Service Revenue | Type: regular | Tenant: 2f546ea8-b12f-4d15-bbdb-9650412fa361
+ID: dae83ec9-a07e-4f96-978c-095f008f8b5c | Code: 401002 | Name: Service Revenue | Type: regular | Tenant: 0f7186cf-d40c-4569-b1f3-88fd935821a8
+ID: 7b5f4832-2dff-467b-9e8f-49b56e73a380 | Code: 401002 | Name: Service Revenue | Type: regular | Tenant: 5c0e354c-c157-427f-a8fc-bcb0b8ec3157
+ID: 5de896e8-6917-4127-b36f-77fc4558408a | Code: 401002 | Name: Service Revenue | Type: regular | Tenant: 2481cb02-57c2-4380-8f64-482e8bb648a5
+ID: 324789ea-46e8-4693-8616-66337b2d69b9 | Code: 401999 | Name: Debug Revenue | Type: regular | Tenant: 93630a4c-4621-45a8-9fb6-4559ea8dcd08
+ID: cc46d1d7-fcc6-4cff-9f00-eea97de1d9b2 | Code: 402 | Name: Other Income | Type: view | Tenant: 87d8d9fd-9bfc-456f-8018-8d28fadadf28
+ID: 482654c3-6052-46ac-bdc3-22579437ff83 | Code: 402 | Name: Other Income | Type: view | Tenant: 2f546ea8-b12f-4d15-bbdb-9650412fa361
+ID: 6b9f37a0-59dd-40d7-8d43-1b0140fdcf67 | Code: 402 | Name: Other Income | Type: view | Tenant: 2481cb02-57c2-4380-8f64-482e8bb648a5
+ID: 18c19fe4-f0ce-44fa-aeb9-0f310bf38610 | Code: 402 | Name: Other Income | Type: view | Tenant: 5c0e354c-c157-427f-a8fc-bcb0b8ec3157
+ID: c248f90c-8c9c-4951-af42-6e66481492fa | Code: 402 | Name: Other Income | Type: view | Tenant: 0f7186cf-d40c-4569-b1f3-88fd935821a8
+ID: 7eb7bcb2-f3ea-450c-a5bc-29bb7e641b2b | Code: 402001 | Name: Interest Income | Type: regular | Tenant: 87d8d9fd-9bfc-456f-8018-8d28fadadf28
+ID: 778ba001-890f-46f4-ba93-cd17f145e54c | Code: 402001 | Name: Interest Income | Type: regular | Tenant: 0f7186cf-d40c-4569-b1f3-88fd935821a8
+ID: a9f8c3b1-05b9-4498-8923-b476b04b1bbd | Code: 402001 | Name: Interest Income | Type: regular | Tenant: 2f546ea8-b12f-4d15-bbdb-9650412fa361
+ID: ac4156c9-723b-45c2-b7de-e9114d06725a | Code: 402001 | Name: Interest Income | Type: regular | Tenant: 5c0e354c-c157-427f-a8fc-bcb0b8ec3157
+ID: dbf2842a-2262-427b-b120-a201c6bf8695 | Code: 402001 | Name: Interest Income | Type: regular | Tenant: 2481cb02-57c2-4380-8f64-482e8bb648a5
+ID: 642519d3-4012-485b-94f9-1239be9d7a25 | Code: 601 | Name: Cost of Goods Sold | Type: expense | Tenant: 2481cb02-57c2-4380-8f64-482e8bb648a5
+ID: 9267fd27-1439-41f2-acaf-4ba831a2a2c3 | Code: 601001 | Name: Cost of Goods Sold | Type: expense | Tenant: 2481cb02-57c2-4380-8f64-482e8bb648a5
+
+No obviously corrupt accounts found.

@@ -1,0 +1,412 @@
+﻿python : C:\Users\E
+lsayed3d\AppData\Ro
+aming\Python\Python
+313\site-packages\p
+ydantic\_internal\_
+config.py:383: 
+UserWarning: Valid 
+config keys have 
+changed in V2:
+At line:1 char:1
++ python -m 
+uvicorn main:app 
+--port 8002 > 
+server_log.txt 2>&1
++ ~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~
+~~~~~
+    + CategoryInfo 
+             : No  
+  tSpecified: (C   
+ :\Users\Elsaye    
+... changed in     
+V2::String) [    
+], RemoteExcep    
+tion
+    + FullyQualifi 
+   edErrorId : Na  
+  tiveCommandErr   
+ or
+ 
+* 'orm_mode' has 
+been renamed to 
+'from_attributes'
+  warnings.warn(mes
+sage, UserWarning)
+C:\Users\Elsayed3d\
+AppData\Roaming\Pyt
+hon\Python313\site-
+packages\pydantic\_
+internal\_config.py
+:383: UserWarning: 
+Valid config keys 
+have changed in V2:
+* 'orm_mode' has 
+been renamed to 
+'from_attributes'
+  warnings.warn(mes
+sage, UserWarning)
+C:\Users\Elsayed3d\
+AppData\Roaming\Pyt
+hon\Python313\site-
+packages\pydantic\_
+internal\_config.py
+:383: UserWarning: 
+Valid config keys 
+have changed in V2:
+* 'orm_mode' has 
+been renamed to 
+'from_attributes'
+  warnings.warn(mes
+sage, UserWarning)
+C:\Users\Elsayed3d\
+AppData\Roaming\Pyt
+hon\Python313\site-
+packages\pydantic\_
+internal\_config.py
+:383: UserWarning: 
+Valid config keys 
+have changed in V2:
+* 'orm_mode' has 
+been renamed to 
+'from_attributes'
+  warnings.warn(mes
+sage, UserWarning)
+C:\Users\Elsayed3d\
+AppData\Roaming\Pyt
+hon\Python313\site-
+packages\pydantic\_
+internal\_config.py
+:383: UserWarning: 
+Valid config keys 
+have changed in V2:
+* 'orm_mode' has 
+been renamed to 
+'from_attributes'
+  warnings.warn(mes
+sage, UserWarning)
+C:\Users\Elsayed3d\
+AppData\Roaming\Pyt
+hon\Python313\site-
+packages\pydantic\_
+internal\_config.py
+:383: UserWarning: 
+Valid config keys 
+have changed in V2:
+* 'orm_mode' has 
+been renamed to 
+'from_attributes'
+  warnings.warn(mes
+sage, UserWarning)
+C:\Users\Elsayed3d\
+AppData\Roaming\Pyt
+hon\Python313\site-
+packages\pydantic\_
+internal\_config.py
+:383: UserWarning: 
+Valid config keys 
+have changed in V2:
+* 'orm_mode' has 
+been renamed to 
+'from_attributes'
+  warnings.warn(mes
+sage, UserWarning)
+C:\Users\Elsayed3d\
+AppData\Roaming\Pyt
+hon\Python313\site-
+packages\pydantic\_
+internal\_config.py
+:383: UserWarning: 
+Valid config keys 
+have changed in V2:
+* 'orm_mode' has 
+been renamed to 
+'from_attributes'
+  warnings.warn(mes
+sage, UserWarning)
+INFO:     Started 
+server process 
+[30700]
+INFO:     Waiting 
+for application 
+startup.
+INFO:     
+Application 
+startup complete.
+INFO:     Uvicorn 
+running on http://1
+27.0.0.1:8002 
+(Press CTRL+C to 
+quit)
+INFO:     127.0.0.1:61636 - "GET /accounting/accounts/ HTTP/1.1" 500 Internal Server Error
+ERROR:    
+Exception in ASGI 
+application
+Traceback (most 
+recent call last):
+  File "C:\Users\El
+sayed3d\AppData\Roa
+ming\Python\Python3
+13\site-packages\uv
+icorn\protocols\htt
+p\h11_impl.py", 
+line 409, in 
+run_asgi
+    result = await 
+app(  # type: ignor
+e[func-returns-valu
+e]
+             ^^^^^^
+^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^
+^^
+        
+self.scope, 
+self.receive, 
+self.send
+        ^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^
+^^^^^
+    )
+    ^
+  File "C:\Users\El
+sayed3d\AppData\Roa
+ming\Python\Python3
+13\site-packages\uv
+icorn\middleware\pr
+oxy_headers.py", 
+line 60, in 
+__call__
+    return await 
+self.app(scope, 
+receive, send)
+           ^^^^^^^^
+^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^
+  File "C:\Users\El
+sayed3d\AppData\Roa
+ming\Python\Python3
+13\site-packages\fa
+stapi\applications.
+py", line 1135, in 
+__call__
+    await super()._
+_call__(scope, 
+receive, send)
+  File "C:\Users\El
+sayed3d\AppData\Roa
+ming\Python\Python3
+13\site-packages\st
+arlette\application
+s.py", line 107, 
+in __call__
+    await self.midd
+leware_stack(scope,
+ receive, send)
+  File "C:\Users\El
+sayed3d\AppData\Roa
+ming\Python\Python3
+13\site-packages\st
+arlette\middleware\
+errors.py", line 
+186, in __call__
+    raise exc
+  File "C:\Users\El
+sayed3d\AppData\Roa
+ming\Python\Python3
+13\site-packages\st
+arlette\middleware\
+errors.py", line 
+164, in __call__
+    await 
+self.app(scope, 
+receive, _send)
+  File "C:\Users\El
+sayed3d\AppData\Roa
+ming\Python\Python3
+13\site-packages\st
+arlette\middleware\
+cors.py", line 85, 
+in __call__
+    await 
+self.app(scope, 
+receive, send)
+  File "C:\Users\El
+sayed3d\AppData\Roa
+ming\Python\Python3
+13\site-packages\st
+arlette\middleware\
+exceptions.py", 
+line 63, in 
+__call__
+    await wrap_app_
+handling_exceptions
+(self.app, 
+conn)(scope, 
+receive, send)
+  File "C:\Users\El
+sayed3d\AppData\Roa
+ming\Python\Python3
+13\site-packages\st
+arlette\_exception_
+handler.py", line 
+53, in wrapped_app
+    raise exc
+  File "C:\Users\El
+sayed3d\AppData\Roa
+ming\Python\Python3
+13\site-packages\st
+arlette\_exception_
+handler.py", line 
+42, in wrapped_app
+    await 
+app(scope, 
+receive, sender)
+  File "C:\Users\El
+sayed3d\AppData\Roa
+ming\Python\Python3
+13\site-packages\fa
+stapi\middleware\as
+yncexitstack.py", 
+line 18, in 
+__call__
+    await 
+self.app(scope, 
+receive, send)
+  File "C:\Users\El
+sayed3d\AppData\Roa
+ming\Python\Python3
+13\site-packages\st
+arlette\routing.py"
+, line 716, in 
+__call__
+    await self.midd
+leware_stack(scope,
+ receive, send)
+  File "C:\Users\El
+sayed3d\AppData\Roa
+ming\Python\Python3
+13\site-packages\st
+arlette\routing.py"
+, line 736, in app
+    await route.han
+dle(scope, 
+receive, send)
+  File "C:\Users\El
+sayed3d\AppData\Roa
+ming\Python\Python3
+13\site-packages\st
+arlette\routing.py"
+, line 290, in 
+handle
+    await 
+self.app(scope, 
+receive, send)
+  File "C:\Users\El
+sayed3d\AppData\Roa
+ming\Python\Python3
+13\site-packages\fa
+stapi\routing.py", 
+line 117, in app
+    await wrap_app_
+handling_exceptions
+(app, 
+request)(scope, 
+receive, send)
+  File "C:\Users\El
+sayed3d\AppData\Roa
+ming\Python\Python3
+13\site-packages\st
+arlette\_exception_
+handler.py", line 
+53, in wrapped_app
+    raise exc
+  File "C:\Users\El
+sayed3d\AppData\Roa
+ming\Python\Python3
+13\site-packages\st
+arlette\_exception_
+handler.py", line 
+42, in wrapped_app
+    await 
+app(scope, 
+receive, sender)
+  File "C:\Users\El
+sayed3d\AppData\Roa
+ming\Python\Python3
+13\site-packages\fa
+stapi\routing.py", 
+line 103, in app
+    response = 
+await f(request)
+               
+^^^^^^^^^^^^^^^^
+  File "C:\Users\El
+sayed3d\AppData\Roa
+ming\Python\Python3
+13\site-packages\fa
+stapi\routing.py", 
+line 446, in app
+    content = 
+await 
+serialize_response(
+              ^^^^^
+^^^^^^^^^^^^^^^^^^^
+^
+    ...<10 
+lines>...
+    )
+    ^
+  File "C:\Users\El
+sayed3d\AppData\Roa
+ming\Python\Python3
+13\site-packages\fa
+stapi\routing.py", 
+line 272, in 
+serialize_response
+    raise ResponseV
+alidationError(
+    ...<3 lines>...
+    )
+fastapi.exceptions.
+ResponseValidationE
+rror: 3 validation 
+errors:
+  {'type': 
+'string_type', 
+'loc': 
+('response', 3, 
+'currency'), 
+'msg': 'Input 
+should be a valid 
+string', 'input': 
+None}
+  {'type': 
+'bool_type', 
+'loc': 
+('response', 3, 
+'reconcile'), 
+'msg': 'Input 
+should be a valid 
+boolean', 'input': 
+None}
+  {'type': 
+'bool_type', 
+'loc': 
+('response', 3, 
+'is_active'), 
+'msg': 'Input 
+should be a valid 
+boolean', 'input': 
+None}
+
+  File "C:\Users\El
+sayed3d\Desktop\crm
+\backend\modules\fi
+nance\accounting_ro
+uter.py", line 22, 
+in list_accounts
+    GET /accounting
+/accounts/
+

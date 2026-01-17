@@ -1,0 +1,112 @@
+Fetching PO0019...
+PO found: PO0019 | Vendor: b88bf054-86de-43d4-90f5-e61f5b953ce4 | Amount: 4000.0
+Accounts: Exp=9267fd27-1439-41f2-acaf-4ba831a2a2c3, Payable=142d48f9-b1de-4ebc-a137-1704c0731d8e
+Creating Move 429b5d2f-0961-4251-b85e-149b82235f41...
+Error: (psycopg2.errors.UndefinedColumn) column "tenant_id" of relation "account_move_line" does not exist
+LINE 2:             INSERT INTO account_move_line (id, tenant_id, mo...
+                                                       ^
+
+[SQL: 
+            INSERT INTO account_move_line (id, tenant_id, move_id, account_id, partner_id, name, debit, credit, balance, created_at)
+            VALUES (%(id)s, %(tid)s, %(mid)s, %(aid)s, %(pid)s, %(name)s, %(debit)s, 0, %(debit)s, NOW())
+        ]
+[parameters: {'id': '7add7984-751d-48ee-935a-aec96eef5634', 'tid': '2481cb02-57c2-4380-8f64-482e8bb648a5', 'mid': '429b5d2f-0961-4251-b85e-149b82235f41', 'aid': '9267fd27-1439-41f2-acaf-4ba831a2a2c3', 'pid': 'b88bf054-86de-43d4-90f5-e61f5b953ce4', 'name': 'Exp PO0019', 'debit': 4000.0}]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+Traceback (most recent call last):
+  File "C:\Users\Elsayed3d\AppData\Roaming\Python\Python313\site-packages\sqlalchemy\engine\base.py", line 1967, in _exec_single_context
+    self.dialect.do_execute(
+    ~~~~~~~~~~~~~~~~~~~~~~~^
+        cursor, str_statement, effective_parameters, context
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\Elsayed3d\AppData\Roaming\Python\Python313\site-packages\sqlalchemy\engine\default.py", line 952, in do_execute
+    cursor.execute(statement, parameters)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+psycopg2.errors.UndefinedColumn: column "tenant_id" of relation "account_move_line" does not exist
+LINE 2:             INSERT INTO account_move_line (id, tenant_id, mo...
+                                                       ^
+
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\Elsayed3d\Desktop\crm\backend\create_bill_for_po0019.py", line 67, in <module>
+    db.execute(text("""
+    ~~~~~~~~~~^^^^^^^^^
+        INSERT INTO account_move_line (id, tenant_id, move_id, account_id, partner_id, name, debit, credit, balance, created_at)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+        "name": f"Exp {po_name}", "debit": amount
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    })
+    ^^
+  File "C:\Users\Elsayed3d\AppData\Roaming\Python\Python313\site-packages\sqlalchemy\orm\session.py", line 2351, in execute
+    return self._execute_internal(
+           ~~~~~~~~~~~~~~~~~~~~~~^
+        statement,
+        ^^^^^^^^^^
+    ...<4 lines>...
+        _add_event=_add_event,
+        ^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\Elsayed3d\AppData\Roaming\Python\Python313\site-packages\sqlalchemy\orm\session.py", line 2258, in _execute_internal
+    result = conn.execute(
+        statement, params or {}, execution_options=execution_options
+    )
+  File "C:\Users\Elsayed3d\AppData\Roaming\Python\Python313\site-packages\sqlalchemy\engine\base.py", line 1419, in execute
+    return meth(
+        self,
+        distilled_parameters,
+        execution_options or NO_OPTIONS,
+    )
+  File "C:\Users\Elsayed3d\AppData\Roaming\Python\Python313\site-packages\sqlalchemy\sql\elements.py", line 527, in _execute_on_connection
+    return connection._execute_clauseelement(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        self, distilled_params, execution_options
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\Elsayed3d\AppData\Roaming\Python\Python313\site-packages\sqlalchemy\engine\base.py", line 1641, in _execute_clauseelement
+    ret = self._execute_context(
+        dialect,
+    ...<8 lines>...
+        cache_hit=cache_hit,
+    )
+  File "C:\Users\Elsayed3d\AppData\Roaming\Python\Python313\site-packages\sqlalchemy\engine\base.py", line 1846, in _execute_context
+    return self._exec_single_context(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^
+        dialect, context, statement, parameters
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\Elsayed3d\AppData\Roaming\Python\Python313\site-packages\sqlalchemy\engine\base.py", line 1986, in _exec_single_context
+    self._handle_dbapi_exception(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        e, str_statement, effective_parameters, cursor, context
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\Elsayed3d\AppData\Roaming\Python\Python313\site-packages\sqlalchemy\engine\base.py", line 2363, in _handle_dbapi_exception
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+  File "C:\Users\Elsayed3d\AppData\Roaming\Python\Python313\site-packages\sqlalchemy\engine\base.py", line 1967, in _exec_single_context
+    self.dialect.do_execute(
+    ~~~~~~~~~~~~~~~~~~~~~~~^
+        cursor, str_statement, effective_parameters, context
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\Elsayed3d\AppData\Roaming\Python\Python313\site-packages\sqlalchemy\engine\default.py", line 952, in do_execute
+    cursor.execute(statement, parameters)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+sqlalchemy.exc.ProgrammingError: (psycopg2.errors.UndefinedColumn) column "tenant_id" of relation "account_move_line" does not exist
+LINE 2:             INSERT INTO account_move_line (id, tenant_id, mo...
+                                                       ^
+
+[SQL: 
+            INSERT INTO account_move_line (id, tenant_id, move_id, account_id, partner_id, name, debit, credit, balance, created_at)
+            VALUES (%(id)s, %(tid)s, %(mid)s, %(aid)s, %(pid)s, %(name)s, %(debit)s, 0, %(debit)s, NOW())
+        ]
+[parameters: {'id': '7add7984-751d-48ee-935a-aec96eef5634', 'tid': '2481cb02-57c2-4380-8f64-482e8bb648a5', 'mid': '429b5d2f-0961-4251-b85e-149b82235f41', 'aid': '9267fd27-1439-41f2-acaf-4ba831a2a2c3', 'pid': 'b88bf054-86de-43d4-90f5-e61f5b953ce4', 'name': 'Exp PO0019', 'debit': 4000.0}]
+(Background on this error at: https://sqlalche.me/e/20/f405)

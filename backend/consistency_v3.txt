@@ -1,0 +1,50 @@
+Active Contact: x3 vendor | ID: b88bf054-86de-43d4-90f5-e61f5b953ce4
+
+--- Purchase Orders ---
+PO PO0002 | Vendor: None | MISMATCH
+    -> Status: DOES NOT EXIST
+PO PO0004 | Vendor: c757d5c8-6d15-4088-a648-b0066c7bdf29 | MISMATCH
+    -> Status: Exists: mobile shop
+PO PO0003 | Vendor: aae332fd-72be-4386-b52f-a6e5b3f9a409 | MISMATCH
+    -> Status: Exists: trade line
+PO PO0006 | Vendor: f94b067b-97a1-4f23-8637-5390236fbb11 | MISMATCH
+    -> Status: Exists: conact3
+PO PO0005 | Vendor: f94b067b-97a1-4f23-8637-5390236fbb11 | MISMATCH
+    -> Status: Exists: conact3
+PO PO0007 | Vendor: 217dd053-1f7a-41d7-a7d4-23bda34cd3e6 | MISMATCH
+    -> Status: Exists: x1 vendor
+PO PO0008 | Vendor: None | MISMATCH
+    -> Status: DOES NOT EXIST
+PO PO0009 | Vendor: None | MISMATCH
+    -> Status: DOES NOT EXIST
+PO PO0010 | Vendor: None | MISMATCH
+    -> Status: DOES NOT EXIST
+PO PO0011 | Vendor: None | MISMATCH
+    -> Status: DOES NOT EXIST
+PO PO0012 | Vendor: None | MISMATCH
+    -> Status: DOES NOT EXIST
+PO PO0013 | Vendor: 8871f96c-0111-4293-9a29-3091db272396 | MISMATCH
+    -> Status: Exists: x2 vendor
+PO PO-AVCO-TEST-1 | Vendor: None | MISMATCH
+    -> Status: DOES NOT EXIST
+PO PO-AVCO-TEST-2 | Vendor: None | MISMATCH
+    -> Status: DOES NOT EXIST
+PO PO0016 | Vendor: aae332fd-72be-4386-b52f-a6e5b3f9a409 | MISMATCH
+    -> Status: Exists: trade line
+PO PO0017 | Vendor: 9dde8ccf-75b9-438e-a4da-538296c02927 | MISMATCH
+    -> Status: Exists: ismail
+PO PO0018 | Vendor: 9dde8ccf-75b9-438e-a4da-538296c02927 | MISMATCH
+    -> Status: Exists: ismail
+PO PO0019 | Vendor: b88bf054-86de-43d4-90f5-e61f5b953ce4 | MATCH
+
+--- Account Move Lines (Sample) ---
+Line 110aed1f-9adc-43c7-bac2-f9258616ab50 | Name: x9 (Qty: 5.0) | Partner: ee1ca941-a418-4080-85c4-5becae30a6f5 | MISMATCH
+Line c0fef418-8316-4d8a-8ba9-4c62cd7b50d1 | Name: Invoice for SO0059 | Partner: ee1ca941-a418-4080-85c4-5becae30a6f5 | MISMATCH
+Line ce435a76-057e-466e-ac24-a93b6565e267 | Name: x9 (Qty: 5.0) | Partner: ee1ca941-a418-4080-85c4-5becae30a6f5 | MISMATCH
+Line 461544e8-10f0-43ec-b4fd-8d0497947a90 | Name: Invoice for SO0059 | Partner: ee1ca941-a418-4080-85c4-5becae30a6f5 | MISMATCH
+Line 947c18f4-c4e4-4526-9468-aaed67dc512e | Name: x9 (Qty: 5.0) | Partner: ee1ca941-a418-4080-85c4-5becae30a6f5 | MISMATCH
+Line a4c131ab-ebb7-4677-84d5-9fbc394903b6 | Name: Invoice for SO0059 | Partner: ee1ca941-a418-4080-85c4-5becae30a6f5 | MISMATCH
+Line 369b40d6-90be-45e3-9e73-b2202200b4cd | Name: x9 (Qty: 5.0) | Partner: ee1ca941-a418-4080-85c4-5becae30a6f5 | MISMATCH
+Line 4492e1eb-87a4-4812-9b02-be00b0f99460 | Name: Invoice for SO0059 | Partner: ee1ca941-a418-4080-85c4-5becae30a6f5 | MISMATCH
+Line 24b7311b-4418-4ad3-98e3-d59cf22dbda7 | Name: x9 (Qty: 5.0) | Partner: ee1ca941-a418-4080-85c4-5becae30a6f5 | MISMATCH
+Line 6a257ea3-5a4b-4872-b9bf-e22a75339f65 | Name: Invoice for SO0059 | Partner: ee1ca941-a418-4080-85c4-5becae30a6f5 | MISMATCH

@@ -1,0 +1,21 @@
+Tenant ID: 5c0e354c-c157-427f-a8fc-bcb0b8ec3157
+Partner ID: 7b204b1d-9d33-4a56-82d2-2e36e3d4b17a
+--- DEBUG PARTNER LEDGER ---
+Partner: watch vendor
+Opening: 0.0
+Line: Vendor Bill #adf4b030-a368-4ef4-81dd-a848f25b2b42 | D: 0.0 | C: 22800.0 | Bal: -22800.0
+Line: Payment Reference | D: 22800.0 | C: 0.0 | Bal: 0.0
+Closing: 0.0
+
+--- DEBUG GENERAL LEDGER (CASH) ---
+Account: Cash on Hand (108001)
+Opening: 0.0
+Line: Payment to 7b204b1d-9d33-4a56-82d2-2e36e3d4b17a | D: 0.0 | C: 22800.0 | Bal: -22800.0
+Closing: -22800.0
+
+--- DEBUG GENERAL LEDGER (PAYABLE) ---
+Account: Trade Payables (205001)
+Opening: 0.0
+Line: Payment Reference | D: 22800.0 | C: 0.0 | Bal: 22800.0
+Line: Vendor Bill #adf4b030-a368-4ef4-81dd-a848f25b2b42 | D: 0.0 | C: 22800.0 | Bal: 0.0
+Closing: 0.0
